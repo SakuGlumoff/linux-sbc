@@ -5,8 +5,8 @@
 	(uuid "6fd52552-9be7-4de4-a163-30b9f0f1bc6d")
 	(paper "A3")
 	(title_block
-		(title "Linux SBC")
-		(date "2026-09-01")
+		(title "Linux MBC / Peripheral board")
+		(date "2026-12-23")
 		(rev "v1.0.0")
 	)
 	(lib_symbols
@@ -7925,7 +7925,7 @@
 			(justify left bottom)
 		)
 		(uuid "93e34d0a-126f-4ef4-b9a1-9bc2d02fd9b8")
-		(property "Net Class" "SCREEN"
+		(property "Netclass" "SCREEN"
 			(at 288.8615 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8020,6 +8020,12 @@
 			(uuid "8ae90091-57b1-4691-adb4-b779bc28afe8")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01210")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01210")
@@ -8039,7 +8045,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0432fecc-1168-4cf3-be1c-3cd7a520f416")
-		(property "Reference" "J1201"
+		(property "Reference" "J4"
 			(at 147.32 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8152,6 +8158,12 @@
 			(uuid "557f0b7d-e370-48fe-bec6-055db324d945")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "J4")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "J1201")
@@ -8172,7 +8184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1321757c-815e-484f-867d-8f0b6bdc7b63")
-		(property "Reference" "R1209"
+		(property "Reference" "R39"
 			(at 367.03 233.172 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8300,6 +8312,12 @@
 			(uuid "2bc69b18-a10e-4942-9d48-eae5dbef044f")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "R39")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "R1209")
@@ -8319,7 +8337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1457c334-1845-468b-ba23-00e8ec6816d8")
-		(property "Reference" "L1201"
+		(property "Reference" "L1"
 			(at 219.71 108.712 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8436,6 +8454,12 @@
 			(uuid "4bec1313-016d-4c3b-b062-2a16b466f3c7")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "L1")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "L1201")
@@ -8515,6 +8539,12 @@
 			(uuid "40a06bc0-8e88-4a30-b11e-ef640a4e6d3b")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01202")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01202")
@@ -8594,6 +8624,12 @@
 			(uuid "6b19ff4c-7569-4c4a-8893-37be15c6cf6c")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01203")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01203")
@@ -8672,6 +8708,12 @@
 			(uuid "7658a71f-00da-48fb-9054-49ff4364db90")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01204")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01204")
@@ -8692,7 +8734,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3996e583-f2cf-4f40-8255-3b15c8b6ce5a")
-		(property "Reference" "R1206"
+		(property "Reference" "R36"
 			(at 246.38 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8820,6 +8862,12 @@
 			(uuid "37bd7249-1a8f-410e-a307-607d940deed9")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "R36")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "R1206")
@@ -8899,6 +8947,12 @@
 			(uuid "92ccd9b3-d846-472b-902c-be9ae68bb6fe")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01205")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01205")
@@ -8919,7 +8973,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "484906d0-0f25-4010-a005-d25d9b901c39")
-		(property "Reference" "D1201"
+		(property "Reference" "D9"
 			(at 242.57 108.458 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9036,6 +9090,12 @@
 			(uuid "7ad373f0-237c-4c7c-b0fc-f71c01c91446")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "D9")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "D1201")
@@ -9057,7 +9117,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5262cd9f-74aa-4bfc-98c0-0c45e6e72708")
-		(property "Reference" "R1201"
+		(property "Reference" "R31"
 			(at 60.706 124.206 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9163,6 +9223,12 @@
 			(uuid "153006c7-6a48-41b1-944e-2d07a277c108")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "R31")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "R1201")
@@ -9242,6 +9308,12 @@
 			(uuid "b85b0fb3-a62b-4904-9251-f231e6e17831")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01207")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01207")
@@ -9261,7 +9333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ae1c20c-a68b-469f-968b-70b7645613a2")
-		(property "Reference" "J1203"
+		(property "Reference" "J6"
 			(at 383.54 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9473,6 +9545,12 @@
 			(uuid "9376a1f6-9ff4-4674-91f0-408b7e2de277")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "J6")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "J1203")
@@ -9493,7 +9571,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c4130f2-40cc-47be-b5d1-bc6092db821f")
-		(property "Reference" "C1205"
+		(property "Reference" "C36"
 			(at 365.76 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9632,6 +9710,12 @@
 			(uuid "b79f66f7-ee7b-47e4-99b6-44ce358b139c")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "C36")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "C1205")
@@ -9711,6 +9795,12 @@
 			(uuid "7e4c3420-d7af-4176-b020-4272d37bcbd9")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01206")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01206")
@@ -9730,7 +9820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81a456b8-f9a5-4c02-954a-ae35a38db236")
-		(property "Reference" "U1202"
+		(property "Reference" "U6"
 			(at 222.25 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9840,6 +9930,12 @@
 			(uuid "290e2d85-cd2d-41f8-9c33-b6942c6a1550")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "U6")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "U1202")
@@ -9861,7 +9957,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "832bcd39-3adb-4bff-99e2-b2ddb6139b1e")
-		(property "Reference" "R1204"
+		(property "Reference" "R34"
 			(at 93.98 103.632 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9989,6 +10085,12 @@
 			(uuid "8df36c75-c730-4535-a79d-d4cc644311e0")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "R34")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "R1204")
@@ -10068,6 +10170,12 @@
 			(uuid "c3b40254-5438-472e-bdfa-46381e32854e")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01209")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01209")
@@ -10088,7 +10196,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91199070-9527-4871-b4c4-a0b5b87858f9")
-		(property "Reference" "C1203"
+		(property "Reference" "C34"
 			(at 257.81 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10227,6 +10335,12 @@
 			(uuid "8c95024f-01f7-43a8-8f22-d78757d622a6")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "C34")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "C1203")
@@ -10246,7 +10360,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "914caf60-c0ba-4aaa-93f2-5cd056c53902")
-		(property "Reference" "C1202"
+		(property "Reference" "C33"
 			(at 180.34 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10385,6 +10499,12 @@
 			(uuid "9ceb1aad-1643-4193-8570-05405fb524f4")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "C33")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "C1202")
@@ -10404,7 +10524,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "96792e96-76ac-4bb2-bca9-fce6f2fccb42")
-		(property "Reference" "X1202"
+		(property "Reference" "X2"
 			(at 222.25 173.736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10493,6 +10613,12 @@
 			)
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "X2")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "X1202")
@@ -10513,7 +10639,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b2f540f-8758-44c4-8697-c17ea309fd9a")
-		(property "Reference" "C1201"
+		(property "Reference" "C32"
 			(at 105.41 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10652,6 +10778,12 @@
 			(uuid "c3c37720-486e-40c8-9fd1-4415016d6bca")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "C32")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "C1201")
@@ -10673,7 +10805,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b6bae5c-f8d3-47dd-9ab8-1ff5f7820acb")
-		(property "Reference" "R1205"
+		(property "Reference" "R35"
 			(at 209.55 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10801,6 +10933,12 @@
 			(uuid "bc03beca-e087-4ea4-b35e-ec8370f04082")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "R35")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "R1205")
@@ -10821,7 +10959,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e3f9526-c99b-46a3-a904-2fa0ac77c7ef")
-		(property "Reference" "R1202"
+		(property "Reference" "R32"
 			(at 72.39 103.632 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10949,6 +11087,12 @@
 			(uuid "b434b554-62c6-4d4b-9c33-da3356338d27")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "R32")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "R1202")
@@ -10969,7 +11113,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f18c591-dcff-4021-8e6d-a06d82f908fc")
-		(property "Reference" "J1202"
+		(property "Reference" "J5"
 			(at 213.36 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11061,6 +11205,12 @@
 			(uuid "0405272f-57a3-4add-bb93-6e61e36702eb")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "J5")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "J1202")
@@ -11081,7 +11231,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a85b8779-3af0-4d19-9431-bb0dfa0724a8")
-		(property "Reference" "R1208"
+		(property "Reference" "R38"
 			(at 354.33 233.172 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11209,6 +11359,12 @@
 			(uuid "e31abafc-eedf-4ead-bb82-07473911a88f")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "R38")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "R1208")
@@ -11229,7 +11385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b21cd8fb-3d1d-409d-86e4-623916f3b13e")
-		(property "Reference" "C1204"
+		(property "Reference" "C35"
 			(at 340.36 233.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11368,6 +11524,12 @@
 			(uuid "33dc6a70-834b-455b-a79f-938e60671e2f")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "C35")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "C1204")
@@ -11446,6 +11608,12 @@
 			(uuid "09b846c8-ec44-4d77-bbea-6a94dba0b528")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01208")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01208")
@@ -11465,7 +11633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc89a6f2-bc28-4f94-9ae0-4081052a2544")
-		(property "Reference" "U1201"
+		(property "Reference" "U5"
 			(at 105.41 116.586 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11602,6 +11770,12 @@
 			(uuid "72011159-a080-4ada-a2a4-1ad1bff1e5cf")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "U5")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "U1201")
@@ -11621,7 +11795,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5437a76-0869-4db9-a21c-befc5441e883")
-		(property "Reference" "R1203"
+		(property "Reference" "R33"
 			(at 77.47 103.632 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11749,6 +11923,12 @@
 			(uuid "e9d6fe43-cfd0-458c-81e7-1afaff8d14fb")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "R33")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "R1203")
@@ -11769,7 +11949,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4b68acc-8077-43f1-ae07-d53becd10457")
-		(property "Reference" "R1207"
+		(property "Reference" "R37"
 			(at 314.706 225.806 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11875,6 +12055,12 @@
 			(uuid "d61bf1b0-ba45-41e0-a486-d00adb7de4e4")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "R37")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "R1207")
@@ -11895,7 +12081,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "f66825b5-04c5-4091-85c0-0174393a0991")
-		(property "Reference" "X1201"
+		(property "Reference" "X1"
 			(at 134.62 196.5324 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11984,6 +12170,12 @@
 			)
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "X1")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "X1201")
@@ -12062,6 +12254,12 @@
 			(uuid "69dc5c9f-c625-4a1b-aa98-196d76bc41c7")
 		)
 		(instances
+			(project "peripherals"
+				(path "/044657ba-d021-4806-981d-74205e773e87/b1f2b635-692d-4958-af2c-2b82a4a3c5e3"
+					(reference "#PWR01201")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/530a7454-1232-4a53-8117-19eb81379b71"
 					(reference "#PWR01201")

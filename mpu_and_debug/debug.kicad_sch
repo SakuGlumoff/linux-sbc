@@ -5,8 +5,8 @@
 	(uuid "cc5487f7-fa95-435d-b567-97757fde5b96")
 	(paper "A3")
 	(title_block
-		(title "Linux SBC")
-		(date "2026-09-01")
+		(title "Linux MBC / MPU and Debug board")
+		(date "2026-12-23")
 		(rev "v1.0.0")
 	)
 	(lib_symbols
@@ -4754,12 +4754,6 @@
 		(uuid "e58aefba-fd58-4ae3-80d9-f5c4d96fefb2")
 	)
 	(junction
-		(at 201.93 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "01690b30-4757-4666-9a10-0c36bdca46ee")
-	)
-	(junction
 		(at 90.17 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4916,6 +4910,12 @@
 		(uuid "5be21b94-b4f3-41aa-9dc0-9b56faa947e8")
 	)
 	(junction
+		(at 201.93 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "631acb07-70cb-4e7a-ac59-9514357fd47a")
+	)
+	(junction
 		(at 203.2 241.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4988,12 +4988,6 @@
 		(uuid "c63fd5ce-2303-42ca-aab8-2de98d971ea9")
 	)
 	(junction
-		(at 260.35 181.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6c586f2-0270-4995-b0b9-4e6b99ddd90c")
-	)
-	(junction
 		(at 69.85 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5064,6 +5058,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e8f7ec2c-e9c9-42b7-a0b9-5de8e9589026")
+	)
+	(junction
+		(at 260.35 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc7c5d36-e87f-46d5-9c9c-c0550d838a61")
 	)
 	(no_connect
 		(at 186.69 217.17)
@@ -6612,6 +6612,16 @@
 	)
 	(wire
 		(pts
+			(xy 260.35 181.61) (xy 266.7 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d66eef9-b28e-4b11-a857-d9a497ac2b54")
+	)
+	(wire
+		(pts
 			(xy 68.58 177.8) (xy 68.58 229.87)
 		)
 		(stroke
@@ -6992,16 +7002,6 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 180.34) (xy 260.35 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc3da3ce-19c4-4ac6-8d44-977831f10221")
-	)
-	(wire
-		(pts
 			(xy 25.4 246.38) (xy 25.4 213.36)
 		)
 		(stroke
@@ -7342,6 +7342,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 88.9) (xy 201.93 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0ddb6fd-e07f-4022-9cf2-39c3365ee657")
+	)
+	(wire
+		(pts
 			(xy 218.44 204.47) (xy 250.19 204.47)
 		)
 		(stroke
@@ -7509,16 +7519,6 @@
 			(type default)
 		)
 		(uuid "f826d923-a17c-4120-9b3f-2798fa50f75a")
-	)
-	(wire
-		(pts
-			(xy 201.93 87.63) (xy 201.93 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8abf420-9d70-4a19-9374-7a5b315e1238")
 	)
 	(wire
 		(pts
@@ -7861,12 +7861,12 @@
 		(uuid "99e14e1d-2de3-404c-acbb-55bd3391d536")
 	)
 	(label "V_BUS"
-		(at 67.31 177.8 180)
+		(at 62.23 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "a56ded45-b3af-42e1-821a-3811c2306c46")
 	)
@@ -7973,6 +7973,17 @@
 		)
 		(uuid "3c0883db-4ef6-452e-80d7-41ec4cbdd013")
 	)
+	(hierarchical_label "VDD"
+		(shape input)
+		(at 190.5 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "84ca1dd5-60ad-4e27-9393-7fb4d7f8b77e")
+	)
 	(hierarchical_label "{JTAG}"
 		(shape bidirectional)
 		(at 46.99 90.17 180)
@@ -8006,6 +8017,17 @@
 		)
 		(uuid "e0d6c2fc-ff74-4dfe-888d-98bf53a5d90e")
 	)
+	(hierarchical_label "VDD"
+		(shape input)
+		(at 266.7 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e76a98e2-970d-4136-80b7-7b7cab2bdbcb")
+	)
 	(rule_area
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8038,7 +8060,7 @@
 			(justify left bottom)
 		)
 		(uuid "58d2ba50-7535-4fd1-990c-9011b292d35f")
-		(property "Net Class" "USB"
+		(property "Netclass" "USB"
 			(at 89.5985 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8073,7 +8095,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "059818c6-f4ef-4e2d-be6a-d795b2dfdda6")
-		(property "Reference" "U702"
+		(property "Reference" "U4"
 			(at 233.68 105.156 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8210,6 +8232,12 @@
 			(uuid "b8af09e7-f5b6-4e4b-91a1-f88868b7f4a2")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "U4")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "U702")
@@ -8288,6 +8316,12 @@
 			(uuid "75b94981-2c09-4f52-ad85-03b2618c61f8")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#PWR0704")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#PWR0704")
@@ -8367,6 +8401,12 @@
 			(uuid "4fce36a7-f42a-4f68-a17a-0cb280d75e00")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#PWR0705")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#PWR0705")
@@ -8387,7 +8427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b5d3064-f381-4b6d-a76c-4be6dd6ff7b9")
-		(property "Reference" "C705"
+		(property "Reference" "C85"
 			(at 232.41 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8526,6 +8566,12 @@
 			(uuid "e4fe7582-0c6b-45d5-9636-f5f00ba72adf")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "C85")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "C705")
@@ -8545,7 +8591,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e776935-9c87-4287-a2a8-481e66c7677b")
-		(property "Reference" "R711"
+		(property "Reference" "R102"
 			(at 236.22 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8673,6 +8719,12 @@
 			(uuid "300a1915-986d-4b15-8350-1120b616653d")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R102")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R711")
@@ -8693,7 +8745,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f1856c9-7f4f-44f6-a274-d556c73f372a")
-		(property "Reference" "D708"
+		(property "Reference" "D11"
 			(at 351.028 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8799,6 +8851,12 @@
 			(uuid "3de40d2c-5199-4586-81a1-f02dff429ba8")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "D11")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "D708")
@@ -8818,7 +8876,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "10b5224d-6cfc-4428-9a97-4c9899f451ee")
-		(property "Reference" "R718"
+		(property "Reference" "R109"
 			(at 302.26 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8946,6 +9004,12 @@
 			(uuid "d9b33b1a-1afe-4c3d-8b27-d06be86d637b")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R109")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R718")
@@ -9025,6 +9089,12 @@
 			(uuid "a1939c3d-a2b7-41c7-b000-5f676e426cc8")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#PWR0701")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#PWR0701")
@@ -9104,6 +9174,12 @@
 			(uuid "b178cb96-9d7b-4aa9-b375-2e3edf571b60")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#PWR0709")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#PWR0709")
@@ -9123,7 +9199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24291cf1-e008-4dea-8e94-e1d5a60d6723")
-		(property "Reference" "R719"
+		(property "Reference" "R110"
 			(at 312.42 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9251,6 +9327,12 @@
 			(uuid "556ac4f6-49ed-4990-8bf4-e1a4e51bd175")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R110")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R719")
@@ -9270,7 +9352,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "276a3cb9-9aed-4108-b566-4720950aba9c")
-		(property "Reference" "R705"
+		(property "Reference" "R96"
 			(at 140.97 203.962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9398,6 +9480,12 @@
 			(uuid "caa1d8e5-a54b-4ad4-b52d-0dbf613a667a")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R96")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R705")
@@ -9417,7 +9505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b346d98-60d4-4f85-9e9f-903d8f55dbdb")
-		(property "Reference" "R720"
+		(property "Reference" "R111"
 			(at 322.58 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9545,6 +9633,12 @@
 			(uuid "80e20ff5-4c2c-4003-86d9-dfe250b1cf0f")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R111")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R720")
@@ -9564,7 +9658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30143dd9-0dc0-49fc-aecc-12c634d41289")
-		(property "Reference" "R712"
+		(property "Reference" "R103"
 			(at 236.22 231.902 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9692,6 +9786,12 @@
 			(uuid "547a53e2-763b-4da1-835d-dede8c1ba6a8")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R103")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R712")
@@ -9711,7 +9811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44b35744-44c1-4e46-8724-3d11031ccc37")
-		(property "Reference" "C707"
+		(property "Reference" "C87"
 			(at 262.89 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9850,6 +9950,12 @@
 			(uuid "82389b20-7307-4afc-bd62-fa1e2436cb38")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "C87")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "C707")
@@ -9870,7 +9976,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4705a74e-d76b-4356-8707-c67c52fb1b39")
-		(property "Reference" "J701"
+		(property "Reference" "J4"
 			(at 45.72 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10013,6 +10119,12 @@
 			(uuid "f36369c8-13c9-4f41-ae3d-3564093f9e2a")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "J4")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "J701")
@@ -10032,7 +10144,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ade55bb-3ce5-45e0-ac40-ace174e657e4")
-		(property "Reference" "R708"
+		(property "Reference" "R99"
 			(at 205.74 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10160,6 +10272,12 @@
 			(uuid "26acae3f-28a6-4c0c-921d-fffb20c1a104")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R99")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R708")
@@ -10179,7 +10297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5be3c9a6-4c41-46ed-bd74-c205ab985f3e")
-		(property "Reference" "D705"
+		(property "Reference" "D8"
 			(at 287.528 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10291,6 +10409,12 @@
 			(uuid "23ff0de4-f265-4f39-9fde-9f95136c51f5")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "D8")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "D705")
@@ -10311,7 +10435,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60b15551-047c-4ba0-93cd-2a256a26e120")
-		(property "Reference" "R703"
+		(property "Reference" "R94"
 			(at 113.03 231.902 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10439,6 +10563,12 @@
 			(uuid "4271d9c9-32ca-4d23-bea3-bce653d4d2c0")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R94")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R703")
@@ -10458,7 +10588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "642c8311-90fc-4bef-8f7a-656b35bb2da2")
-		(property "Reference" "C703"
+		(property "Reference" "C83"
 			(at 180.34 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10597,6 +10727,12 @@
 			(uuid "44a0c405-03f7-4c58-9ff1-681b28cd33e0")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "C83")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "C703")
@@ -10675,6 +10811,12 @@
 			(uuid "c5ee47bc-4f6f-4ce1-9a6d-c9041b3ffc4e")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#FLG0701")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#FLG0701")
@@ -10696,7 +10838,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e8ea270-629a-4e02-a107-3aaa98910cea")
-		(property "Reference" "R714"
+		(property "Reference" "R105"
 			(at 251.206 209.296 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10802,6 +10944,12 @@
 			(uuid "3d6d7001-db20-41cb-9c9b-82a24ed64aea")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R105")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R714")
@@ -10823,7 +10971,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7173a5f7-868f-4ae7-82da-2846afdd10da")
-		(property "Reference" "R709"
+		(property "Reference" "R100"
 			(at 201.676 112.776 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10929,6 +11077,12 @@
 			(uuid "de90b351-1312-4fc8-b5e8-c16619b28743")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R100")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R709")
@@ -10948,7 +11102,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7358a7c5-ecd8-47fd-a8ad-ee80d1531fcd")
-		(property "Reference" "R722"
+		(property "Reference" "R113"
 			(at 350.52 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11076,6 +11230,12 @@
 			(uuid "dd6a99c1-efec-49e8-9dea-a4ddb23bf884")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R113")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R722")
@@ -11095,7 +11255,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73a1ae5e-d466-4c98-b063-fb78be9136f7")
-		(property "Reference" "R721"
+		(property "Reference" "R112"
 			(at 337.82 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11223,6 +11383,12 @@
 			(uuid "faa44d13-60f6-4edc-b43c-692476b35902")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R112")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R721")
@@ -11302,6 +11468,12 @@
 			(uuid "e455df61-936f-4a0c-b3fa-8dd7293b1d70")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#PWR0702")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#PWR0702")
@@ -11381,6 +11553,12 @@
 			(uuid "a1a6308b-e764-460e-b31a-980cad3e3ccd")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#PWR0706")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#PWR0706")
@@ -11460,6 +11638,12 @@
 			(uuid "da18b5e3-9096-41e9-940b-ec2d266c9aa1")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#PWR0710")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#PWR0710")
@@ -11479,7 +11663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "867b06b4-768f-4119-9414-d903f9e3f0b6")
-		(property "Reference" "R706"
+		(property "Reference" "R97"
 			(at 153.67 203.962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11607,6 +11791,12 @@
 			(uuid "4cadd917-116a-4771-a52a-0fc9740c6467")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R97")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R706")
@@ -11627,7 +11817,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "87908dfa-947d-4388-b731-351c7e825432")
-		(property "Reference" "D707"
+		(property "Reference" "D10"
 			(at 338.328 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11733,6 +11923,12 @@
 			(uuid "3876c01a-753b-4f65-ae75-edbc4cdaa54a")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "D10")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "D707")
@@ -11752,7 +11948,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8bab07f9-4d8e-4e16-9ac3-b0ec18ff049d")
-		(property "Reference" "R715"
+		(property "Reference" "R106"
 			(at 270.51 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11880,6 +12076,12 @@
 			(uuid "939bcdbd-b8e5-4f5e-bd6f-6e093bdf9f9f")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R106")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R715")
@@ -11900,7 +12102,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "990423a7-a755-4538-ac8c-64df474293a2")
-		(property "Reference" "R707"
+		(property "Reference" "R98"
 			(at 200.66 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12028,6 +12230,12 @@
 			(uuid "98d9abf1-9873-4477-992f-2d0c4b46207a")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R98")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R707")
@@ -12048,7 +12256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9915c150-5d95-4869-a6fc-070d22bbb998")
-		(property "Reference" "D703"
+		(property "Reference" "D6"
 			(at 141.478 188.722 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12154,6 +12362,12 @@
 			(uuid "8081ba60-84c3-4e89-9f94-b30616765824")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "D6")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "D703")
@@ -12173,7 +12387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9df622c3-a789-4873-8d81-40877b5419fd")
-		(property "Reference" "C706"
+		(property "Reference" "C86"
 			(at 250.19 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12312,6 +12526,12 @@
 			(uuid "ce75994f-3b1b-460a-8a66-62c324e3ff88")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "C86")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "C706")
@@ -12332,7 +12552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9df91ff1-1996-4897-b189-0415372f1b66")
-		(property "Reference" "C701"
+		(property "Reference" "C81"
 			(at 67.31 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12471,6 +12691,12 @@
 			(uuid "c479ebdc-efb3-4074-9aab-a3eb7cbbe679")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "C81")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "C701")
@@ -12490,7 +12716,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1cc4133-c30d-491c-9779-5e5931285793")
-		(property "Reference" "R701"
+		(property "Reference" "R92"
 			(at 91.44 103.632 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12618,6 +12844,12 @@
 			(uuid "d3082ab3-a4db-4690-85e7-7d50b759b1f7")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R92")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R701")
@@ -12639,7 +12871,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3e663d8-160d-44e8-ad2a-2f9768407cf0")
-		(property "Reference" "R710"
+		(property "Reference" "R101"
 			(at 220.98 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12767,6 +12999,12 @@
 			(uuid "26876f9f-e1cd-4cbf-96a2-0e019138c2c0")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R101")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R710")
@@ -12787,7 +13025,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad050d33-2b09-4e00-821f-ebb1d5615405")
-		(property "Reference" "R702"
+		(property "Reference" "R93"
 			(at 100.33 231.902 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12915,6 +13153,12 @@
 			(uuid "730d5a9a-4be1-429a-94c8-6df7e1141af0")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R93")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R702")
@@ -12934,7 +13178,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad6e9438-0b4b-45f4-bb35-097630ac7af6")
-		(property "Reference" "R716"
+		(property "Reference" "R107"
 			(at 280.67 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13062,6 +13306,12 @@
 			(uuid "08bd0f4b-ca2d-4257-8550-bdd3ddc93b71")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R107")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R716")
@@ -13141,6 +13391,12 @@
 			(uuid "966611f9-d597-44ef-ac6d-7c781ae6ba19")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#PWR0708")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#PWR0708")
@@ -13162,7 +13418,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af02b26e-3d38-4873-b42e-bf8f00379604")
-		(property "Reference" "R713"
+		(property "Reference" "R104"
 			(at 251.206 204.216 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13268,6 +13524,12 @@
 			(uuid "514f50a1-09c0-4c1e-bf2f-0f41b7b98115")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R104")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R713")
@@ -13287,7 +13549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af21d636-f211-47d7-82af-6e100adff8a9")
-		(property "Reference" "R704"
+		(property "Reference" "R95"
 			(at 128.27 203.962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13415,6 +13677,12 @@
 			(uuid "ff4ae7b5-6c24-4575-9c50-20bcded16f10")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R95")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R704")
@@ -13434,7 +13702,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1f256a1-2bec-4ee0-a339-e6977a688d38")
-		(property "Reference" "C704"
+		(property "Reference" "C84"
 			(at 193.04 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13573,87 +13841,15 @@
 			(uuid "246dec03-a9b3-4db8-9668-9ab6b40dd229")
 		)
 		(instances
-			(project "linux-sbc"
-				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
-					(reference "C704")
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "C84")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 260.35 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c860d107-4d50-4240-ae3c-dfa1df2d8b96")
-		(property "Reference" "#PWR0711"
-			(at 260.35 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_3V3"
-			(at 260.35 177.292 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 260.35 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 260.35 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "975063da-cfd0-4404-83c7-25535c71597f")
-		)
-		(instances
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
-					(reference "#PWR0711")
+					(reference "C704")
 					(unit 1)
 				)
 			)
@@ -13670,7 +13866,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c86afbaa-2c3c-42cd-b2d9-59cab5dc3e56")
-		(property "Reference" "J702"
+		(property "Reference" "J5"
 			(at 82.55 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13756,6 +13952,12 @@
 			(uuid "82e9c49c-c31d-4d27-a094-84d5586f5682")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "J5")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "J702")
@@ -13776,7 +13978,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8933eb3-b833-4cbd-bafc-d8c2c09fb26f")
-		(property "Reference" "D704"
+		(property "Reference" "D7"
 			(at 154.178 188.722 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13882,6 +14084,12 @@
 			(uuid "ec12a112-20cb-4196-8ebe-e8d443885cf5")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "D7")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "D704")
@@ -13960,87 +14168,15 @@
 			(uuid "1ffb5d50-0a8e-4fe2-a5e5-bb4cb290e9e3")
 		)
 		(instances
-			(project "linux-sbc"
-				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
 					(reference "#PWR0712")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 201.93 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d49eb104-fda1-48cd-b1f8-9e4d3fcc99f3")
-		(property "Reference" "#PWR0707"
-			(at 201.93 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_3V3"
-			(at 201.93 84.582 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 201.93 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 201.93 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4114dffd-521f-4c2e-b22a-33b433a64922")
-		)
-		(instances
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
-					(reference "#PWR0707")
+					(reference "#PWR0712")
 					(unit 1)
 				)
 			)
@@ -14057,7 +14193,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8842791-6efd-4e2b-8fac-6544f73774b9")
-		(property "Reference" "C702"
+		(property "Reference" "C82"
 			(at 167.64 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14196,6 +14332,12 @@
 			(uuid "fdc2e590-4a9a-4a8b-bb85-b1b7e7bf8fd3")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "C82")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "C702")
@@ -14216,7 +14358,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8e810d2-33a7-4b48-9fbb-7ef8062ecd5b")
-		(property "Reference" "D702"
+		(property "Reference" "D5"
 			(at 128.778 188.722 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14322,6 +14464,12 @@
 			(uuid "efd1371d-c39f-4ff3-9cc2-b9981f0935a8")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "D5")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "D702")
@@ -14401,6 +14549,12 @@
 			(uuid "6c609d70-e330-46be-b6d1-8eb3ea9a098e")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "#PWR0703")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "#PWR0703")
@@ -14420,7 +14574,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6240ba3-a8df-4968-aa07-397a705a8fea")
-		(property "Reference" "D701"
+		(property "Reference" "D4"
 			(at 66.802 233.1719 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14548,6 +14702,12 @@
 			(uuid "b05d6eef-8fd2-4b23-8194-c92436691a7f")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "D4")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "D701")
@@ -14567,7 +14727,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f91de5ff-9063-4bb5-b5c7-7c471740cf83")
-		(property "Reference" "D706"
+		(property "Reference" "D9"
 			(at 319.278 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14679,6 +14839,12 @@
 			(uuid "342020f8-9ba1-487a-9068-ce611bd05961")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "D9")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "D706")
@@ -14698,7 +14864,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa5f30ce-7102-433f-8f6b-19d75144424c")
-		(property "Reference" "R717"
+		(property "Reference" "R108"
 			(at 290.83 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14826,6 +14992,12 @@
 			(uuid "0e3ac7f0-586e-4bf4-acc7-081b87aa73e0")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "R108")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "R717")
@@ -14846,7 +15018,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fad3384e-49e9-4252-84b6-ac44ed80b852")
-		(property "Reference" "U701"
+		(property "Reference" "U3"
 			(at 207.01 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15034,6 +15206,12 @@
 			(uuid "33994e43-d71b-49eb-9ee4-ffb0860fe3be")
 		)
 		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/6ff38f74-19c8-474b-b04f-55e7404cdb98"
+					(reference "U3")
+					(unit 1)
+				)
+			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/5e32b227-0684-45b9-8c92-9550e4036164"
 					(reference "U701")
