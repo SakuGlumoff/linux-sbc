@@ -4064,145 +4064,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:VCC"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VCC"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"VCC\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "VCC_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "VCC_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(rectangle
 		(start 12.7 50.8)
@@ -4346,6 +4207,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0067a889-d83c-420b-a27e-d077e32eed75")
+	)
+	(junction
+		(at 88.9 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08c478ce-3997-4768-ae18-da76c5390514")
 	)
 	(junction
 		(at 377.19 222.25)
@@ -4622,12 +4489,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ecbfdefa-af56-4a12-9628-c0eea94d97f0")
-	)
-	(junction
-		(at 88.9 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "efcffda6-7c05-481d-a5ce-4bbba84d197d")
 	)
 	(no_connect
 		(at 314.96 204.47)
@@ -5077,6 +4938,16 @@
 			(type default)
 		)
 		(uuid "368acf63-4b13-4c62-b6b9-1277a56d5cf0")
+	)
+	(wire
+		(pts
+			(xy 82.55 152.4) (xy 88.9 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3775d4bb-8368-4c2c-a7dd-7db65a8aece4")
 	)
 	(wire
 		(pts
@@ -5590,16 +5461,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 114.3) (xy 157.48 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80269a7b-cdd3-4f50-9b65-1b73e5a6d857")
-	)
-	(wire
-		(pts
 			(xy 190.5 118.11) (xy 215.9 118.11)
 		)
 		(stroke
@@ -5610,7 +5471,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 118.11) (xy 167.64 118.11)
+			(xy 158.75 118.11) (xy 167.64 118.11)
 		)
 		(stroke
 			(width 0)
@@ -6230,16 +6091,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 151.13) (xy 88.9 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d836d220-f137-42c9-816d-bf234fde3289")
-	)
-	(wire
-		(pts
 			(xy 299.72 175.26) (xy 299.72 207.01)
 		)
 		(stroke
@@ -6728,6 +6579,17 @@
 		)
 		(uuid "f5d36aa7-1eb4-4e58-8f1a-342e97875452")
 	)
+	(hierarchical_label "V_3V3"
+		(shape input)
+		(at 82.55 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1047cd4b-a8d2-4a65-bc83-37ff8fa1066f")
+	)
 	(hierarchical_label "{ETH}"
 		(shape bidirectional)
 		(at 72.39 167.64 180)
@@ -6738,6 +6600,17 @@
 			(justify right)
 		)
 		(uuid "9bc00fc5-65bc-4fd5-8bcd-be73e793be97")
+	)
+	(hierarchical_label "V_3V3"
+		(shape input)
+		(at 158.75 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c0757cf1-570d-4e3f-930b-fe45c5ce8e7b")
 	)
 	(rule_area
 		(exclude_from_sim no)
@@ -6827,90 +6700,6 @@
 					(italic yes)
 				)
 				(justify left)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 88.9 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "065aaf5b-7497-4619-96fc-0b087fbf3eb9")
-		(property "Reference" "#PWR01001"
-			(at 88.9 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_3V3"
-			(at 88.9 148.082 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 88.9 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cb6cb2b7-1901-4619-b155-0a69d68e467d")
-		)
-		(instances
-			(project "peripherals"
-				(path "/044657ba-d021-4806-981d-74205e773e87/f6eed589-1829-4f79-8d4c-dfcae9b48a13"
-					(reference "#PWR01001")
-					(unit 1)
-				)
-			)
-			(project "linux-sbc"
-				(path "/fa11a02f-8043-4153-ab69-88d766503017/9ca4e50e-b0f6-43cd-b87d-1fd05ae8a1fe"
-					(reference "#PWR01001")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -9348,90 +9137,6 @@
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/9ca4e50e-b0f6-43cd-b87d-1fd05ae8a1fe"
 					(reference "#FLG01001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 157.48 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5593ed20-207e-4134-90fe-4575137e5dc3")
-		(property "Reference" "#PWR01002"
-			(at 157.48 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_3V3"
-			(at 157.48 111.252 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 157.48 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "71a69426-1458-4628-837e-9b508948bca7")
-		)
-		(instances
-			(project "peripherals"
-				(path "/044657ba-d021-4806-981d-74205e773e87/f6eed589-1829-4f79-8d4c-dfcae9b48a13"
-					(reference "#PWR01002")
-					(unit 1)
-				)
-			)
-			(project "linux-sbc"
-				(path "/fa11a02f-8043-4153-ab69-88d766503017/9ca4e50e-b0f6-43cd-b87d-1fd05ae8a1fe"
-					(reference "#PWR01002")
 					(unit 1)
 				)
 			)
