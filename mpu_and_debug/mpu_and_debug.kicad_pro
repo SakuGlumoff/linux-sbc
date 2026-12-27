@@ -280,6 +280,36 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "CHASSIS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(0, 194, 0)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(0, 0, 0)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "PWR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(194, 0, 0)",
+        "tuning_profile": "",
+        "wire_width": 12
       }
     ],
     "meta": {
@@ -521,14 +551,53 @@
       "/Debug/D_P": [
         "USB"
       ],
-      "/SD card/uSD": [
+      "/MPU/uSD.CLK": [
         "uSD"
       ],
-      "/SD card/{uSD}": [
+      "/MPU/uSD.CMD": [
+        "uSD"
+      ],
+      "/MPU/uSD.D0": [
+        "uSD"
+      ],
+      "/MPU/uSD.D1": [
+        "uSD"
+      ],
+      "/MPU/uSD.D2": [
+        "uSD"
+      ],
+      "/MPU/uSD.D3": [
+        "uSD"
+      ],
+      "/MPU/uSD.DET_N": [
+        "uSD"
+      ],
+      "/MPU/{uSD}": [
         "uSD"
       ]
     },
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "CHASSIS",
+        "pattern": "CHASSIS"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "/*/V_*"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "/VIN_*"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "/V_*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -544,7 +613,7 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "method": 0,
+      "method": 1,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
@@ -630,7 +699,106 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "BT": [
+        "BT.TX",
+        "BT.RX",
+        "BT.RTS_N",
+        "BT.CTS_N",
+        "BT.PCM_WS",
+        "BT.PCM_SDO",
+        "BT.PCM_SDI",
+        "BT.PCM_CLK",
+        "BT.REG_ON",
+        "BT.HOST_WKUP",
+        "BT.DEV_WKUP"
+      ],
+      "DEBUG": [
+        "DEBUG.SCL",
+        "DEBUG.SDA",
+        "DEBUG.TX",
+        "DEBUG.RX",
+        "DEBUG.INT_N"
+      ],
+      "ETH": [
+        "ETH.TXD0",
+        "ETH.TXD1",
+        "ETH.TXEN",
+        "ETH.RXD0",
+        "ETH.RXD1",
+        "ETH.CRS_DV",
+        "ETH.MDIO",
+        "ETH.MDC",
+        "ETH.RST_N",
+        "ETH.INT_N",
+        "ETH.REF_CLK"
+      ],
+      "KEYPAD": [
+        "KEYPAD.SCL",
+        "KEYPAD.SDA",
+        "KEYPAD.INT_N"
+      ],
+      "SCREEN": [
+        "SCREEN.R0",
+        "SCREEN.R1",
+        "SCREEN.R2",
+        "SCREEN.R3",
+        "SCREEN.R4",
+        "SCREEN.R5",
+        "SCREEN.R6",
+        "SCREEN.R7",
+        "SCREEN.G0",
+        "SCREEN.G1",
+        "SCREEN.G2",
+        "SCREEN.G3",
+        "SCREEN.G4",
+        "SCREEN.G5",
+        "SCREEN.G6",
+        "SCREEN.G7",
+        "SCREEN.B0",
+        "SCREEN.B1",
+        "SCREEN.B2",
+        "SCREEN.B3",
+        "SCREEN.B4",
+        "SCREEN.B5",
+        "SCREEN.B6",
+        "SCREEN.B7",
+        "SCREEN.DCLK",
+        "SCREEN.DISP",
+        "SCREEN.HSYNC",
+        "SCREEN.VSYNC",
+        "SCREEN.DE",
+        "SCREEN.RST",
+        "SCREEN.INT",
+        "SCREEN.SCL",
+        "SCREEN.SDA",
+        "SCREEN.BL_EN"
+      ],
+      "USB": [
+        "USB.DP",
+        "USB.DN"
+      ],
+      "WLAN": [
+        "WLAN.D0",
+        "WLAN.D1",
+        "WLAN.D2",
+        "WLAN.D3",
+        "WLAN.CLK",
+        "WLAN.CMD",
+        "WLAN.REG_ON",
+        "WLAN.LPO",
+        "WLAN.HOST_WKUP"
+      ],
+      "uSD": [
+        "uSD.D0",
+        "uSD.D1",
+        "uSD.D2",
+        "uSD.D3",
+        "uSD.CLK",
+        "uSD.CMD",
+        "uSD.DET_N"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -667,17 +835,17 @@
     "top_level_sheets": [
       {
         "filename": "mpu_and_debug.kicad_sch",
-        "name": "mpu_and_debug",
+        "name": "MPU and Debug board",
         "uuid": "64a25aa9-72d8-4f76-af4b-b929f06a0776"
       }
     ],
-    "used_designators": "#FLG201,#PWR101,#PWR103-104,#PWR202-203,#PWR407-414,#PWR713,#PWR1106-1107,C1-156,C206-210,C212-213,C215,D1-11,D201-202,F201-202,FID101-103,H101-104,J1-7,J102-103,L1-4,L201,R1-143,R215-216,SW1,SYM101-103,TP1-6,U1-6,Y1-2",
+    "used_designators": "#FLG1-5,#FLG201-204,#FLG301-304,#FLG601,#PWR1-45,#PWR101-109,#PWR201-205,#PWR301-308,#PWR401-414,#PWR501-507,#PWR601-610,#PWR701-702,#PWR713,#PWR801-805,#PWR901-906,#PWR1106-1107,C1-156,C201-226,C301-326,C401-447,C501-547,C601-608,C701,C801-822,D1-12,D101,D201-202,D301-302,D401-402,D601-608,D701,F1,F101,F201-202,FID1-3,FID101-103,H1-4,H101-104,J1-7,J101-103,J201-202,J301-302,J601-603,J701,J901-902,JP601,L1-4,L201-204,L301-304,R1-144,R201-205,R215-216,R301-385,R401-483,R601-622,R701-703,R801-829,SW1,SW301,SW401,SYM1-3,SYM101-103,TP1-6,TP201,TP301-305,TP401-405,U1-6,U201,U301,U401,U601-603,U801,Y1-2,Y301-302,Y401-402",
     "variants": []
   },
   "sheets": [
     [
       "64a25aa9-72d8-4f76-af4b-b929f06a0776",
-      "mpu_and_debug"
+      "MPU and Debug board"
     ],
     [
       "dd36da1b-27a5-41f5-b8fe-a9440bd8b838",
@@ -702,6 +870,10 @@
     [
       "8f9e5127-61ab-447c-a648-eb4c91e1a5dd",
       "DDR"
+    ],
+    [
+      "457cd1b5-6d7a-4d2c-af7e-d35ab35ccb93",
+      "Peripheral board connector"
     ]
   ],
   "text_variables": {},

@@ -133,7 +133,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x04"
+		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -144,7 +144,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 5.08 0)
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -153,8 +153,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04"
-				(at 0 -7.62 0)
+			(property "Value" "Conn_01x06"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -185,7 +185,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -218,16 +218,27 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_1_1"
+			(symbol "Conn_01x06_1_1"
 				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -6.35)
+					(start -1.27 6.35)
+					(end 1.27 -8.89)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -274,8 +285,19 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -293,7 +315,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -311,7 +333,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -329,7 +351,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
+					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -339,6 +361,42 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2656,7 +2714,7 @@
 		)
 		(uuid "fd6c002a-bc99-4232-a527-9a036cc50827")
 	)
-	(text_box "4. PMIC"
+	(text_box "2. PMIC"
 		(exclude_from_sim no)
 		(at 12.7 12.7 0)
 		(size 393.7 38.1)
@@ -2700,7 +2758,7 @@
 	)
 	(text_box "I2C address:\n0b0110011 / 0x33h"
 		(exclude_from_sim no)
-		(at 165.1 220.98 0)
+		(at 165.1 228.6 0)
 		(size 25.4 7.62)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2726,7 +2784,7 @@
 		(uuid "09547f65-b72c-4d31-af18-619c5d60237b")
 	)
 	(junction
-		(at 279.4 215.9)
+		(at 279.4 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "18080158-e703-43b8-9f68-e4e005a4bc3d")
@@ -2738,7 +2796,7 @@
 		(uuid "1bcf2690-958c-4367-9d08-2e957311a372")
 	)
 	(junction
-		(at 194.31 215.9)
+		(at 194.31 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e07172b-f669-4e8e-8d46-0b0b2d5c8d93")
@@ -2774,7 +2832,7 @@
 		(uuid "2ccbdea8-ca35-4caf-9a1d-b6b5828d35e8")
 	)
 	(junction
-		(at 111.76 193.04)
+		(at 100.33 193.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2fc64fc7-e01b-46fc-ab4c-2f3a089227d2")
@@ -2786,7 +2844,7 @@
 		(uuid "33ec4bf2-61a0-4d0d-af53-81bd566be8b0")
 	)
 	(junction
-		(at 114.3 200.66)
+		(at 107.95 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36a2fa37-bd9a-4418-b94f-582f9a174cb5")
@@ -2798,7 +2856,7 @@
 		(uuid "37d80657-fb53-46c3-9847-575ff2a8df9f")
 	)
 	(junction
-		(at 292.1 215.9)
+		(at 292.1 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38f9337a-c0f3-42b4-abb7-17fb2182f67a")
@@ -2810,7 +2868,7 @@
 		(uuid "3c817ed4-10ab-434b-b24b-2bfa24508140")
 	)
 	(junction
-		(at 125.73 195.58)
+		(at 119.38 195.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3ee5eb96-170c-4fe5-93a9-c2af29998a11")
@@ -2828,7 +2886,7 @@
 		(uuid "42df5c83-cfd4-4b4f-8e9b-e82503299250")
 	)
 	(junction
-		(at 215.9 215.9)
+		(at 215.9 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43c5ab89-48a2-4654-8477-0214c2ee77f0")
@@ -2882,7 +2940,7 @@
 		(uuid "58301d80-575c-402e-8552-29b63b144fef")
 	)
 	(junction
-		(at 114.3 176.53)
+		(at 107.95 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5dd783b5-1482-4cc2-aa40-5adf674a63e4")
@@ -2894,13 +2952,13 @@
 		(uuid "5e76e52c-9fe4-4974-bd23-d5a1983403f8")
 	)
 	(junction
-		(at 254 215.9)
+		(at 254 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "654ea01f-6531-411d-a6e3-927e93f3c653")
 	)
 	(junction
-		(at 115.57 200.66)
+		(at 133.35 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "695c2a47-5157-4b30-a464-8ba67f1e41c0")
@@ -2924,7 +2982,13 @@
 		(uuid "75b3c1cd-9939-4494-ac4c-6e06fe8004d8")
 	)
 	(junction
-		(at 228.6 215.9)
+		(at 160.02 222.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c6ffba5-bec7-4541-9a2a-e902271bf50e")
+	)
+	(junction
+		(at 228.6 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f42dbbc-0dd0-4f14-90ff-f622471adf87")
@@ -2936,7 +3000,7 @@
 		(uuid "80578d8d-2d9d-4dcf-8a12-7eaa80a1003a")
 	)
 	(junction
-		(at 128.27 193.04)
+		(at 121.92 193.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "86adf339-bf2c-4f9a-8ddb-62ef48d601c4")
@@ -2972,7 +3036,7 @@
 		(uuid "94024bb4-bade-4788-8204-6d1e509193da")
 	)
 	(junction
-		(at 101.6 176.53)
+		(at 95.25 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "955bc8d4-b083-46cb-9f58-0b7aa6b0c22f")
@@ -2984,7 +3048,7 @@
 		(uuid "960cb1f3-168d-40f0-89cc-104c61b629fe")
 	)
 	(junction
-		(at 109.22 195.58)
+		(at 97.79 195.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9869cac8-9be3-4dc9-932b-058aea1381b0")
@@ -3008,7 +3072,7 @@
 		(uuid "a54d286a-38a8-4328-aa02-6d44285d70a8")
 	)
 	(junction
-		(at 241.3 215.9)
+		(at 241.3 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a61932b2-3199-4d10-9cca-a6ea1988aa2e")
@@ -3020,7 +3084,7 @@
 		(uuid "a8f06edf-faf7-4ea8-abc7-50685a10fcac")
 	)
 	(junction
-		(at 125.73 176.53)
+		(at 119.38 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a99c82e4-4c48-47af-9982-4f08fb50879c")
@@ -3038,7 +3102,7 @@
 		(uuid "ab301a26-5d48-466d-9012-699c074dc4eb")
 	)
 	(junction
-		(at 266.7 215.9)
+		(at 266.7 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b4d28474-cdbd-425a-819f-40a029f4a113")
@@ -3062,7 +3126,7 @@
 		(uuid "bc09ea80-1f4a-4add-bc38-d3579b4bd3b4")
 	)
 	(junction
-		(at 203.2 215.9)
+		(at 203.2 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1efe8b5-28bd-407d-a549-4ea2ae1acc79")
@@ -3084,6 +3148,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce84f7e0-2486-4007-a70f-c0d6312f0522")
+	)
+	(junction
+		(at 83.82 226.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d11a22fe-9696-4e89-8cb6-010cd5e37e43")
 	)
 	(junction
 		(at 203.2 182.88)
@@ -3116,7 +3186,7 @@
 		(uuid "e4834c24-b140-4ee0-ad2b-87f34f9cf4bc")
 	)
 	(junction
-		(at 101.6 208.28)
+		(at 95.25 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e4a4764a-f7af-4387-a83e-4569a9da53f0")
@@ -3152,7 +3222,7 @@
 		(uuid "f0425251-f397-45a3-8e5d-ab01aa534b72")
 	)
 	(junction
-		(at 128.27 176.53)
+		(at 121.92 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f33ddaa3-9045-4df7-b16c-ccc6716f39f0")
@@ -3198,11 +3268,15 @@
 		(uuid "80457a1b-32b6-4b20-9760-e6fec8bbe85b")
 	)
 	(no_connect
+		(at 82.55 223.52)
+		(uuid "9f13c10f-e93f-4ed1-99a8-bab2a97f3808")
+	)
+	(no_connect
 		(at 194.31 144.78)
 		(uuid "ac274e23-a794-4cb6-abb4-cb2f4cdfcc95")
 	)
 	(bus_entry
-		(at 88.9 203.2)
+		(at 82.55 203.2)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -3211,7 +3285,7 @@
 		(uuid "2eeb1fd3-444b-4749-8d5b-ee9126e9a026")
 	)
 	(bus_entry
-		(at 88.9 195.58)
+		(at 82.55 195.58)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -3220,7 +3294,7 @@
 		(uuid "50113234-035f-413c-8e2f-b483430d6c92")
 	)
 	(bus_entry
-		(at 88.9 193.04)
+		(at 82.55 193.04)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -3229,7 +3303,7 @@
 		(uuid "590f3d80-499a-4dc0-9ea7-9fd0ab78b576")
 	)
 	(bus_entry
-		(at 88.9 200.66)
+		(at 82.55 200.66)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -3238,7 +3312,7 @@
 		(uuid "94287592-f3f3-4f07-99d7-2853fe1529d9")
 	)
 	(bus_entry
-		(at 88.9 198.12)
+		(at 82.55 198.12)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -3247,7 +3321,7 @@
 		(uuid "d797fd07-2b2f-43d5-b7dd-334c09ead61b")
 	)
 	(bus_entry
-		(at 88.9 208.28)
+		(at 82.55 208.28)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -3257,7 +3331,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 176.53) (xy 128.27 176.53)
+			(xy 119.38 176.53) (xy 121.92 176.53)
 		)
 		(stroke
 			(width 0)
@@ -3267,7 +3341,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 205.74) (xy 194.31 215.9)
+			(xy 194.31 205.74) (xy 194.31 222.25)
 		)
 		(stroke
 			(width 0)
@@ -3307,7 +3381,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 195.58) (xy 109.22 218.44)
+			(xy 97.79 195.58) (xy 97.79 218.44)
 		)
 		(stroke
 			(width 0)
@@ -3327,13 +3401,23 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 186.69) (xy 128.27 193.04)
+			(xy 121.92 186.69) (xy 121.92 193.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "03ebfa12-a895-4924-9ea9-aa30c1fd63eb")
+	)
+	(wire
+		(pts
+			(xy 81.28 218.44) (xy 97.79 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05a30766-9aa2-40e3-a067-e587d9e9113e")
 	)
 	(wire
 		(pts
@@ -3347,7 +3431,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 220.98) (xy 104.14 220.98)
+			(xy 81.28 226.06) (xy 83.82 226.06)
 		)
 		(stroke
 			(width 0)
@@ -3467,7 +3551,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 215.9) (xy 279.4 215.9)
+			(xy 266.7 222.25) (xy 279.4 222.25)
 		)
 		(stroke
 			(width 0)
@@ -3487,7 +3571,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 215.9) (xy 228.6 215.9)
+			(xy 215.9 222.25) (xy 228.6 222.25)
 		)
 		(stroke
 			(width 0)
@@ -3517,7 +3601,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 176.53) (xy 125.73 176.53)
+			(xy 107.95 176.53) (xy 119.38 176.53)
 		)
 		(stroke
 			(width 0)
@@ -3557,7 +3641,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 176.53) (xy 101.6 176.53)
+			(xy 82.55 176.53) (xy 95.25 176.53)
 		)
 		(stroke
 			(width 0)
@@ -3577,7 +3661,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 215.9) (xy 292.1 215.9)
+			(xy 279.4 222.25) (xy 292.1 222.25)
 		)
 		(stroke
 			(width 0)
@@ -3587,7 +3671,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 176.53) (xy 125.73 179.07)
+			(xy 119.38 176.53) (xy 119.38 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3597,7 +3681,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 176.53) (xy 128.27 179.07)
+			(xy 121.92 176.53) (xy 121.92 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3647,7 +3731,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 215.9) (xy 241.3 194.31)
+			(xy 241.3 222.25) (xy 241.3 194.31)
 		)
 		(stroke
 			(width 0)
@@ -3667,7 +3751,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 215.9) (xy 215.9 194.31)
+			(xy 215.9 222.25) (xy 215.9 194.31)
 		)
 		(stroke
 			(width 0)
@@ -3787,7 +3871,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 200.66) (xy 115.57 212.09)
+			(xy 133.35 200.66) (xy 133.35 212.09)
 		)
 		(stroke
 			(width 0)
@@ -3807,7 +3891,7 @@
 	)
 	(bus
 		(pts
-			(xy 85.09 190.5) (xy 86.36 190.5)
+			(xy 78.74 190.5) (xy 80.01 190.5)
 		)
 		(stroke
 			(width 0)
@@ -3827,7 +3911,17 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 195.58) (xy 109.22 195.58)
+			(xy 81.28 223.52) (xy 82.55 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c8fa853-7acb-4677-b9ed-3275282ecdbd")
+	)
+	(wire
+		(pts
+			(xy 82.55 195.58) (xy 119.38 195.58)
 		)
 		(stroke
 			(width 0)
@@ -3887,7 +3981,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 219.71) (xy 115.57 220.98)
+			(xy 133.35 219.71) (xy 133.35 222.25)
 		)
 		(stroke
 			(width 0)
@@ -3904,6 +3998,16 @@
 			(type default)
 		)
 		(uuid "4970a01e-72db-44ca-8b24-13aa7c11eee1")
+	)
+	(wire
+		(pts
+			(xy 81.28 215.9) (xy 83.82 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a2a8f18-0b57-4399-b06d-5c1352b92d95")
 	)
 	(wire
 		(pts
@@ -3947,7 +4051,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 198.12) (xy 162.56 198.12)
+			(xy 82.55 198.12) (xy 162.56 198.12)
 		)
 		(stroke
 			(width 0)
@@ -3967,7 +4071,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 176.53) (xy 101.6 179.07)
+			(xy 95.25 176.53) (xy 95.25 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3987,6 +4091,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 215.9) (xy 83.82 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50127228-1a4e-4d30-a07e-2e266695dd31")
+	)
+	(wire
+		(pts
 			(xy 317.5 147.32) (xy 317.5 146.05)
 		)
 		(stroke
@@ -3997,7 +4111,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 194.31) (xy 254 215.9)
+			(xy 254 194.31) (xy 254 222.25)
 		)
 		(stroke
 			(width 0)
@@ -4017,7 +4131,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 220.98) (xy 104.14 223.52)
+			(xy 83.82 226.06) (xy 83.82 228.6)
 		)
 		(stroke
 			(width 0)
@@ -4027,7 +4141,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 186.69) (xy 125.73 195.58)
+			(xy 119.38 186.69) (xy 119.38 195.58)
 		)
 		(stroke
 			(width 0)
@@ -4107,7 +4221,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 176.53) (xy 114.3 176.53)
+			(xy 95.25 176.53) (xy 107.95 176.53)
 		)
 		(stroke
 			(width 0)
@@ -4127,17 +4241,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 195.58) (xy 125.73 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "625e80c0-f0e3-4954-9498-bb00fba3152a")
-	)
-	(wire
-		(pts
-			(xy 203.2 215.9) (xy 215.9 215.9)
+			(xy 203.2 222.25) (xy 215.9 222.25)
 		)
 		(stroke
 			(width 0)
@@ -4207,27 +4311,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 215.9) (xy 111.76 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a0b53d9-5448-4e6d-b41c-6c5fb1b7d8cd")
-	)
-	(wire
-		(pts
-			(xy 115.57 200.66) (xy 162.56 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a65731a-f6aa-4ede-b75a-461e34534626")
-	)
-	(wire
-		(pts
-			(xy 292.1 194.31) (xy 292.1 215.9)
+			(xy 292.1 194.31) (xy 292.1 222.25)
 		)
 		(stroke
 			(width 0)
@@ -4247,7 +4331,17 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 176.53) (xy 114.3 179.07)
+			(xy 81.28 220.98) (xy 100.33 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b07ddec-0ef0-4eb8-a840-c4e25dec4863")
+	)
+	(wire
+		(pts
+			(xy 107.95 176.53) (xy 107.95 179.07)
 		)
 		(stroke
 			(width 0)
@@ -4267,7 +4361,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 195.58) (xy 162.56 195.58)
+			(xy 119.38 195.58) (xy 162.56 195.58)
 		)
 		(stroke
 			(width 0)
@@ -4277,7 +4371,7 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 217.17) (xy 292.1 215.9)
+			(xy 292.1 223.52) (xy 292.1 222.25)
 		)
 		(stroke
 			(width 0)
@@ -4317,7 +4411,7 @@
 	)
 	(bus
 		(pts
-			(xy 86.36 198.12) (xy 86.36 195.58)
+			(xy 80.01 198.12) (xy 80.01 195.58)
 		)
 		(stroke
 			(width 0)
@@ -4337,7 +4431,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 176.53) (xy 146.05 176.53)
+			(xy 121.92 176.53) (xy 146.05 176.53)
 		)
 		(stroke
 			(width 0)
@@ -4347,7 +4441,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 215.9) (xy 203.2 194.31)
+			(xy 203.2 222.25) (xy 203.2 194.31)
 		)
 		(stroke
 			(width 0)
@@ -4357,7 +4451,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 208.28) (xy 129.54 208.28)
+			(xy 95.25 208.28) (xy 116.84 208.28)
 		)
 		(stroke
 			(width 0)
@@ -4367,7 +4461,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 193.04) (xy 162.56 193.04)
+			(xy 121.92 193.04) (xy 162.56 193.04)
 		)
 		(stroke
 			(width 0)
@@ -4487,7 +4581,7 @@
 	)
 	(bus
 		(pts
-			(xy 86.36 200.66) (xy 86.36 198.12)
+			(xy 80.01 200.66) (xy 80.01 198.12)
 		)
 		(stroke
 			(width 0)
@@ -4537,7 +4631,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 193.04) (xy 111.76 215.9)
+			(xy 100.33 193.04) (xy 100.33 220.98)
 		)
 		(stroke
 			(width 0)
@@ -4627,7 +4721,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 193.04) (xy 111.76 193.04)
+			(xy 82.55 193.04) (xy 121.92 193.04)
 		)
 		(stroke
 			(width 0)
@@ -4647,7 +4741,7 @@
 	)
 	(bus
 		(pts
-			(xy 86.36 193.04) (xy 86.36 195.58)
+			(xy 80.01 193.04) (xy 80.01 195.58)
 		)
 		(stroke
 			(width 0)
@@ -4667,7 +4761,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 186.69) (xy 101.6 208.28)
+			(xy 95.25 186.69) (xy 95.25 208.28)
 		)
 		(stroke
 			(width 0)
@@ -4677,17 +4771,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 205.74) (xy 147.32 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ae13150-29e5-4274-975e-5e6395306d57")
-	)
-	(wire
-		(pts
-			(xy 88.9 200.66) (xy 115.57 200.66)
+			(xy 82.55 200.66) (xy 162.56 200.66)
 		)
 		(stroke
 			(width 0)
@@ -4827,7 +4911,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 215.9) (xy 194.31 215.9)
+			(xy 203.2 222.25) (xy 194.31 222.25)
 		)
 		(stroke
 			(width 0)
@@ -4857,7 +4941,7 @@
 	)
 	(bus
 		(pts
-			(xy 86.36 193.04) (xy 86.36 190.5)
+			(xy 80.01 193.04) (xy 80.01 190.5)
 		)
 		(stroke
 			(width 0)
@@ -4947,13 +5031,23 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 215.9) (xy 266.7 194.31)
+			(xy 266.7 222.25) (xy 266.7 194.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bf658d3c-8085-46a0-8953-6ed33a3505ab")
+	)
+	(wire
+		(pts
+			(xy 133.35 222.25) (xy 160.02 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfdfb86c-a4fb-4c2b-b3ca-801bd8a40290")
 	)
 	(wire
 		(pts
@@ -4967,7 +5061,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 203.2) (xy 162.56 203.2)
+			(xy 82.55 203.2) (xy 162.56 203.2)
 		)
 		(stroke
 			(width 0)
@@ -5037,7 +5131,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 215.9) (xy 254 215.9)
+			(xy 241.3 222.25) (xy 254 222.25)
 		)
 		(stroke
 			(width 0)
@@ -5057,7 +5151,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 182.88) (xy 160.02 215.9)
+			(xy 160.02 182.88) (xy 160.02 222.25)
 		)
 		(stroke
 			(width 0)
@@ -5067,7 +5161,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 215.9) (xy 241.3 215.9)
+			(xy 228.6 222.25) (xy 241.3 222.25)
 		)
 		(stroke
 			(width 0)
@@ -5087,7 +5181,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 213.36) (xy 102.87 213.36)
+			(xy 81.28 213.36) (xy 83.82 213.36)
 		)
 		(stroke
 			(width 0)
@@ -5097,7 +5191,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 194.31) (xy 279.4 215.9)
+			(xy 279.4 194.31) (xy 279.4 222.25)
 		)
 		(stroke
 			(width 0)
@@ -5117,7 +5211,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 215.9) (xy 160.02 215.9)
+			(xy 194.31 222.25) (xy 160.02 222.25)
 		)
 		(stroke
 			(width 0)
@@ -5127,7 +5221,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 208.28) (xy 162.56 208.28)
+			(xy 124.46 208.28) (xy 162.56 208.28)
 		)
 		(stroke
 			(width 0)
@@ -5147,7 +5241,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 194.31) (xy 228.6 215.9)
+			(xy 228.6 194.31) (xy 228.6 222.25)
 		)
 		(stroke
 			(width 0)
@@ -5187,7 +5281,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 208.28) (xy 101.6 208.28)
+			(xy 82.55 208.28) (xy 95.25 208.28)
 		)
 		(stroke
 			(width 0)
@@ -5227,23 +5321,13 @@
 	)
 	(bus
 		(pts
-			(xy 86.36 200.66) (xy 86.36 205.74)
+			(xy 80.01 200.66) (xy 80.01 205.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "dc23882a-7b6a-4323-9a8b-43be1b2b96b3")
-	)
-	(wire
-		(pts
-			(xy 111.76 193.04) (xy 128.27 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de3dd2e4-5e7a-47df-87d7-0f155637d6c7")
 	)
 	(wire
 		(pts
@@ -5257,7 +5341,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 215.9) (xy 266.7 215.9)
+			(xy 254 222.25) (xy 266.7 222.25)
 		)
 		(stroke
 			(width 0)
@@ -5387,16 +5471,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 218.44) (xy 109.22 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f420b882-0a44-4858-aa8b-8d1e9c2dee13")
-	)
-	(wire
-		(pts
 			(xy 266.7 129.54) (xy 323.85 129.54)
 		)
 		(stroke
@@ -5417,7 +5491,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 186.69) (xy 114.3 200.66)
+			(xy 107.95 186.69) (xy 107.95 200.66)
 		)
 		(stroke
 			(width 0)
@@ -5455,7 +5529,7 @@
 		)
 		(uuid "ff98544f-a15c-44b8-8c0a-30c758618620")
 	)
-	(label "VDD_LDO6"
+	(label "V_LDO6"
 		(at 204.47 165.1 180)
 		(effects
 			(font
@@ -5466,7 +5540,7 @@
 		(uuid "2d24f498-f1fa-4ffc-90b1-f6b227bd2da4")
 	)
 	(label "PMIC.SCL"
-		(at 88.9 195.58 0)
+		(at 82.55 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5476,7 +5550,7 @@
 		(uuid "35573317-36aa-4800-bbff-1463355932c3")
 	)
 	(label "PMIC.INT_N"
-		(at 88.9 208.28 0)
+		(at 82.55 208.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5485,7 +5559,7 @@
 		)
 		(uuid "3be9b964-19c4-4147-a7f5-6fd861457020")
 	)
-	(label "INTLDO"
+	(label "V_INT"
 		(at 204.47 180.34 180)
 		(effects
 			(font
@@ -5495,7 +5569,7 @@
 		)
 		(uuid "3d23d17f-23a0-4758-838a-fceffb296288")
 	)
-	(label "VLX4"
+	(label "V_LX4"
 		(at 204.47 137.16 180)
 		(effects
 			(font
@@ -5515,7 +5589,7 @@
 		)
 		(uuid "6abb5042-8a10-4c82-9a54-610433a37472")
 	)
-	(label "VLX1"
+	(label "V_LX1"
 		(at 204.47 114.3 180)
 		(effects
 			(font
@@ -5526,7 +5600,7 @@
 		(uuid "7a3e1207-2568-433a-8aec-8eee540f73a6")
 	)
 	(label "PMIC.SDA"
-		(at 88.9 193.04 0)
+		(at 82.55 193.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5535,7 +5609,7 @@
 		)
 		(uuid "97ca8e77-215d-4e9e-bf07-8ae1ecd546e2")
 	)
-	(label "VLX2"
+	(label "V_LX2"
 		(at 204.47 121.92 180)
 		(effects
 			(font
@@ -5545,7 +5619,7 @@
 		)
 		(uuid "a49792d1-24d3-4825-a674-8c1ca76954a7")
 	)
-	(label "VDD_LDO3"
+	(label "V_LDO3"
 		(at 204.47 157.48 180)
 		(effects
 			(font
@@ -5556,7 +5630,7 @@
 		(uuid "a92689bd-516e-45cf-a573-c23043565df9")
 	)
 	(label "PMIC.CTRL"
-		(at 88.9 198.12 0)
+		(at 82.55 198.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5576,7 +5650,7 @@
 		(uuid "b936b6dc-24ad-43dd-877e-4921ca617631")
 	)
 	(label "PMIC.WKUP"
-		(at 88.9 203.2 0)
+		(at 82.55 203.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5585,7 +5659,7 @@
 		)
 		(uuid "ee3da1a6-6ac6-463d-b36a-9d00f09ce8ac")
 	)
-	(label "VLX3"
+	(label "V_LX3"
 		(at 204.47 129.54 180)
 		(effects
 			(font
@@ -5596,7 +5670,7 @@
 		(uuid "f0e6af64-ec01-4d27-8939-31be1bd9cc83")
 	)
 	(label "PMIC.RST_N"
-		(at 88.9 200.66 0)
+		(at 82.55 200.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5605,7 +5679,7 @@
 		)
 		(uuid "f5791743-81dc-4bee-9712-b3760a470b43")
 	)
-	(hierarchical_label "VREF_DDR"
+	(hierarchical_label "V_REF_DDR"
 		(shape output)
 		(at 330.2 177.8 0)
 		(effects
@@ -5627,7 +5701,7 @@
 		)
 		(uuid "29c8fdce-d3ca-496b-af11-2a1b150ca285")
 	)
-	(hierarchical_label "VDD_DDR"
+	(hierarchical_label "V_DDR"
 		(shape output)
 		(at 328.93 121.92 0)
 		(effects
@@ -5636,31 +5710,9 @@
 			)
 			(justify left)
 		)
-		(uuid "3bc551c4-12f6-4a38-8176-5aa089d81306")
+		(uuid "7961d45e-0fa1-4752-bd9f-e9732c32b03e")
 	)
-	(hierarchical_label "VDD"
-		(shape output)
-		(at 328.93 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4784abee-b6a8-4568-98fd-04737e9803f6")
-	)
-	(hierarchical_label "VDD"
-		(shape output)
-		(at 102.87 213.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5c05e950-eb35-4e0d-bbfe-3b282946f278")
-	)
-	(hierarchical_label "VDD_ADC"
+	(hierarchical_label "V_ADC"
 		(shape output)
 		(at 330.2 162.56 0)
 		(effects
@@ -5671,9 +5723,9 @@
 		)
 		(uuid "8be7bfcb-bbf3-43c9-9900-ff19e1b94a35")
 	)
-	(hierarchical_label "VDD"
+	(hierarchical_label "V_MPU_IO"
 		(shape output)
-		(at 88.9 176.53 180)
+		(at 82.55 176.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5682,7 +5734,7 @@
 		)
 		(uuid "98cd8033-2bbc-43d4-97e2-302af9a66ce4")
 	)
-	(hierarchical_label "VDD_SD"
+	(hierarchical_label "V_SD"
 		(shape output)
 		(at 330.2 170.18 0)
 		(effects
@@ -5693,7 +5745,7 @@
 		)
 		(uuid "9d695c4e-7675-47b7-8687-232487b4ed0e")
 	)
-	(hierarchical_label "VDD_DDR"
+	(hierarchical_label "V_DDR"
 		(shape output)
 		(at 139.7 157.48 180)
 		(effects
@@ -5704,7 +5756,7 @@
 		)
 		(uuid "af4f079c-25c4-46f7-b017-196ae0a8f264")
 	)
-	(hierarchical_label "VDD_SD_IO"
+	(hierarchical_label "V_SD_IO"
 		(shape output)
 		(at 330.2 172.72 0)
 		(effects
@@ -5715,7 +5767,7 @@
 		)
 		(uuid "c226ebe3-8bca-45d7-8bf0-7ffb7e677787")
 	)
-	(hierarchical_label "VDD_CORE"
+	(hierarchical_label "V_CORE"
 		(shape output)
 		(at 328.93 137.16 0)
 		(effects
@@ -5726,7 +5778,7 @@
 		)
 		(uuid "cbfd42cb-1995-464b-99bb-081fb0ae8c89")
 	)
-	(hierarchical_label "VDD_USB"
+	(hierarchical_label "V_USB"
 		(shape output)
 		(at 330.2 182.88 0)
 		(effects
@@ -5737,7 +5789,7 @@
 		)
 		(uuid "d84a88bd-1261-4694-b530-1c913bd84532")
 	)
-	(hierarchical_label "VDD_CPU"
+	(hierarchical_label "V_CPU"
 		(shape output)
 		(at 328.93 114.3 0)
 		(effects
@@ -5748,9 +5800,20 @@
 		)
 		(uuid "db5a0edb-50f7-47b3-a871-6bf8728b79be")
 	)
+	(hierarchical_label "V_MPU_IO"
+		(shape output)
+		(at 328.93 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "de59f84d-a4f8-4210-8072-8e674a5fab4d")
+	)
 	(hierarchical_label "{PMIC}"
 		(shape bidirectional)
-		(at 85.09 190.5 180)
+		(at 78.74 190.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5758,6 +5821,17 @@
 			(justify right)
 		)
 		(uuid "f062a0e9-2586-40eb-aef1-2bfacb72b952")
+	)
+	(hierarchical_label "V_MPU_IO"
+		(shape output)
+		(at 83.82 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa05d4a6-6653-4e41-a8c4-0702cbe8f6d4")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -5770,7 +5844,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0487cd14-600e-45a8-b430-5f84ff9b0adb")
-		(property "Reference" "C12"
+		(property "Reference" "C212"
 			(at 218.44 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5911,7 +5985,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C12")
+					(reference "C212")
 					(unit 1)
 				)
 			)
@@ -5934,7 +6008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0946d030-bf31-443c-b935-f65be54d3be0")
-		(property "Reference" "C18"
+		(property "Reference" "C218"
 			(at 256.54 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6075,7 +6149,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C18")
+					(reference "C218")
 					(unit 1)
 				)
 			)
@@ -6098,7 +6172,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1201e525-d3a8-474a-a92a-6c78660b0930")
-		(property "Reference" "L3"
+		(property "Reference" "L203"
 			(at 213.36 128.524 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6217,7 +6291,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "L3")
+					(reference "L203")
 					(unit 1)
 				)
 			)
@@ -6240,7 +6314,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b694922-a3a7-49dc-aa47-9e83deab9dfb")
-		(property "Reference" "U1"
+		(property "Reference" "U201"
 			(at 177.8 111.506 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6472,7 +6546,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "U1")
+					(reference "U201")
 					(unit 1)
 				)
 			)
@@ -6495,7 +6569,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bb2f711-3f19-4d9e-98bc-011d38085c25")
-		(property "Reference" "C21"
+		(property "Reference" "C221"
 			(at 281.94 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6636,7 +6710,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C21")
+					(reference "C221")
 					(unit 1)
 				)
 			)
@@ -6659,7 +6733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bee7b40-2d23-4ea3-b86f-588953acd776")
-		(property "Reference" "C14"
+		(property "Reference" "C214"
 			(at 231.14 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6800,7 +6874,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C14")
+					(reference "C214")
 					(unit 1)
 				)
 			)
@@ -6823,7 +6897,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3281d51a-fa67-4497-ad81-d32da6eaed18")
-		(property "Reference" "#FLG0403"
+		(property "Reference" "#FLG0203"
 			(at 323.85 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -6884,7 +6958,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#FLG0403")
+					(reference "#FLG0203")
 					(unit 1)
 				)
 			)
@@ -6907,7 +6981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36022e9a-5f41-4b73-95f2-f717645c5ce0")
-		(property "Reference" "C8"
+		(property "Reference" "C208"
 			(at 148.59 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7048,7 +7122,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C8")
+					(reference "C208")
 					(unit 1)
 				)
 			)
@@ -7071,7 +7145,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4074ca3a-8899-484d-a8e2-351ff79bcb36")
-		(property "Reference" "C7"
+		(property "Reference" "C207"
 			(at 148.59 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7212,7 +7286,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C7")
+					(reference "C207")
 					(unit 1)
 				)
 			)
@@ -7235,7 +7309,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e8a6849-57e4-4c62-9639-ca58498240ba")
-		(property "Reference" "C1"
+		(property "Reference" "C201"
 			(at 110.49 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7376,99 +7450,13 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C1")
+					(reference "C201")
 					(unit 1)
 				)
 			)
 			(project "linux-sbc"
 				(path "/fa11a02f-8043-4153-ab69-88d766503017/b1491768-4eca-4c4e-8d13-68e94666bd26"
 					(reference "C401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:Earth")
-		(at 115.57 220.98 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5fdae273-b197-4bd3-b712-4c8da0dc8555")
-		(property "Reference" "#PWR0402"
-			(at 115.57 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 115.57 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 115.57 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 115.57 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "72ceec74-b828-423a-a071-32c04787369d")
-		)
-		(instances
-			(project "mpu_and_debug"
-				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#PWR0402")
-					(unit 1)
-				)
-			)
-			(project "linux-sbc"
-				(path "/fa11a02f-8043-4153-ab69-88d766503017/b1491768-4eca-4c4e-8d13-68e94666bd26"
-					(reference "#PWR0402")
 					(unit 1)
 				)
 			)
@@ -7485,7 +7473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a7f714d-4f05-4554-aa12-ba083eb5a5bd")
-		(property "Reference" "C23"
+		(property "Reference" "C223"
 			(at 294.64 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7626,7 +7614,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C23")
+					(reference "C223")
 					(unit 1)
 				)
 			)
@@ -7649,7 +7637,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d8fda46-1b99-4b06-8ba4-d116a0b002b8")
-		(property "Reference" "#FLG0404"
+		(property "Reference" "#FLG0204"
 			(at 323.85 133.985 0)
 			(hide yes)
 			(show_name no)
@@ -7710,7 +7698,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#FLG0404")
+					(reference "#FLG0204")
 					(unit 1)
 				)
 			)
@@ -7733,7 +7721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6de02924-087f-4344-a415-ac8788a31c9e")
-		(property "Reference" "C22"
+		(property "Reference" "C222"
 			(at 281.94 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7874,7 +7862,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C22")
+					(reference "C222")
 					(unit 1)
 				)
 			)
@@ -7897,7 +7885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f601260-97fe-4f29-ab10-2d5c37fa9798")
-		(property "Reference" "C16"
+		(property "Reference" "C216"
 			(at 243.84 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8038,7 +8026,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C16")
+					(reference "C216")
 					(unit 1)
 				)
 			)
@@ -8052,7 +8040,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 125.73 182.88 0)
+		(at 119.38 182.88 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8062,8 +8050,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "733ac7c2-5a14-42d2-9335-a8c06480f946")
-		(property "Reference" "R3"
-			(at 124.46 179.832 0)
+		(property "Reference" "R203"
+			(at 118.11 179.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8074,7 +8062,7 @@
 			)
 		)
 		(property "Value" "4.7 kΩ"
-			(at 124.46 181.61 0)
+			(at 118.11 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8085,7 +8073,7 @@
 			)
 		)
 		(property "Footprint" "perfect_footprints:R_0201_0603Metric"
-			(at 127.508 182.88 90)
+			(at 121.158 182.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8096,7 +8084,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
-			(at 125.73 182.88 0)
+			(at 119.38 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8107,7 +8095,7 @@
 			)
 		)
 		(property "Description" "4.7 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
-			(at 125.73 182.88 0)
+			(at 119.38 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8118,7 +8106,7 @@
 			)
 		)
 		(property "MPN" "ERJ-1GNF4701C"
-			(at 125.73 182.88 0)
+			(at 119.38 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8129,7 +8117,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic Electronic Components"
-			(at 125.73 182.88 0)
+			(at 119.38 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8140,7 +8128,7 @@
 			)
 		)
 		(property "Tolerance" "1 %"
-			(at 124.46 182.88 0)
+			(at 118.11 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8151,7 +8139,7 @@
 			)
 		)
 		(property "Power rating" "0.05 W"
-			(at 124.46 184.15 0)
+			(at 118.11 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8162,7 +8150,7 @@
 			)
 		)
 		(property "Size" "0201"
-			(at 124.46 185.4201 0)
+			(at 118.11 185.4201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8173,7 +8161,7 @@
 			)
 		)
 		(property "Digi-Key Part Number" "P123031CT-ND"
-			(at 125.73 182.88 0)
+			(at 119.38 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8192,7 +8180,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "R3")
+					(reference "R203")
 					(unit 1)
 				)
 			)
@@ -8206,7 +8194,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 292.1 217.17 0)
+		(at 292.1 223.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8216,8 +8204,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74433494-6ff0-4f36-a3d0-3039cdfb659b")
-		(property "Reference" "#PWR0405"
-			(at 292.1 223.52 0)
+		(property "Reference" "#PWR0204"
+			(at 292.1 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8228,7 +8216,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 292.1 222.25 0)
+			(at 292.1 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8239,7 +8227,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 292.1 217.17 0)
+			(at 292.1 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8250,7 +8238,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 292.1 217.17 0)
+			(at 292.1 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8261,7 +8249,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 292.1 217.17 0)
+			(at 292.1 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8277,7 +8265,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#PWR0405")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -8300,7 +8288,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7635a677-1094-46a2-96a4-a5a8531d0425")
-		(property "Reference" "L4"
+		(property "Reference" "L204"
 			(at 213.36 136.144 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8419,7 +8407,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "L4")
+					(reference "L204")
 					(unit 1)
 				)
 			)
@@ -8434,7 +8422,7 @@
 	(symbol
 		(lib_name "R_1")
 		(lib_id "Device:R")
-		(at 101.6 182.88 0)
+		(at 95.25 182.88 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8444,8 +8432,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ece9953-858f-440f-9037-dbe1ed8fd8d1")
-		(property "Reference" "R1"
-			(at 100.33 179.832 0)
+		(property "Reference" "R201"
+			(at 93.98 179.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8456,7 +8444,7 @@
 			)
 		)
 		(property "Value" "10 kΩ"
-			(at 100.33 181.61 0)
+			(at 93.98 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8467,7 +8455,7 @@
 			)
 		)
 		(property "Footprint" "perfect_footprints:R_0201_0603Metric"
-			(at 103.378 182.88 90)
+			(at 97.028 182.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8478,7 +8466,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
-			(at 101.6 182.88 0)
+			(at 95.25 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8489,7 +8477,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
-			(at 101.6 182.88 0)
+			(at 95.25 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8500,7 +8488,7 @@
 			)
 		)
 		(property "MPN" "ERJ-1GNF1002C"
-			(at 101.6 182.88 0)
+			(at 95.25 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8511,7 +8499,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic Electronic Components"
-			(at 101.6 182.88 0)
+			(at 95.25 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8522,7 +8510,7 @@
 			)
 		)
 		(property "Tolerance" "1 %"
-			(at 100.33 182.88 0)
+			(at 93.98 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8533,7 +8521,7 @@
 			)
 		)
 		(property "Power rating" "0.05 W"
-			(at 100.33 184.15 0)
+			(at 93.98 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8544,7 +8532,7 @@
 			)
 		)
 		(property "Size" "0201"
-			(at 100.33 185.4201 0)
+			(at 93.98 185.4201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8555,7 +8543,7 @@
 			)
 		)
 		(property "Digi-Key Part Number" "P122414CT-ND"
-			(at 101.6 182.88 0)
+			(at 95.25 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8574,7 +8562,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "R1")
+					(reference "R201")
 					(unit 1)
 				)
 			)
@@ -8597,7 +8585,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f0bdecd-1fee-422b-a1b1-51183bfb2766")
-		(property "Reference" "C26"
+		(property "Reference" "C226"
 			(at 320.04 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,7 +8726,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C26")
+					(reference "C226")
 					(unit 1)
 				)
 			)
@@ -8761,7 +8749,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "862859d2-f4bd-45c7-98e9-833bc3e0c480")
-		(property "Reference" "C9"
+		(property "Reference" "C209"
 			(at 148.59 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8902,7 +8890,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C9")
+					(reference "C209")
 					(unit 1)
 				)
 			)
@@ -8925,7 +8913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "890c76f4-f833-4301-b74e-d88ce73db410")
-		(property "Reference" "C20"
+		(property "Reference" "C220"
 			(at 269.24 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9066,7 +9054,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C20")
+					(reference "C220")
 					(unit 1)
 				)
 			)
@@ -9089,7 +9077,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89d37b41-3794-4252-8d2b-2e85af6c7641")
-		(property "Reference" "C19"
+		(property "Reference" "C219"
 			(at 269.24 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9230,7 +9218,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C19")
+					(reference "C219")
 					(unit 1)
 				)
 			)
@@ -9253,7 +9241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9246b121-02f8-423d-986a-d5050424c327")
-		(property "Reference" "C4"
+		(property "Reference" "C203"
 			(at 123.19 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9394,7 +9382,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C4")
+					(reference "C203")
 					(unit 1)
 				)
 			)
@@ -9409,7 +9397,7 @@
 	(symbol
 		(lib_name "R_1")
 		(lib_id "Device:R")
-		(at 133.35 208.28 90)
+		(at 120.65 208.28 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9419,8 +9407,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92847ad4-5df0-4ae1-b884-cf90de8fff29")
-		(property "Reference" "R5"
-			(at 130.556 208.026 90)
+		(property "Reference" "R204"
+			(at 117.856 208.026 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9431,7 +9419,7 @@
 			)
 		)
 		(property "Value" "0 Ω"
-			(at 136.144 208.026 90)
+			(at 123.444 208.026 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9442,7 +9430,7 @@
 			)
 		)
 		(property "Footprint" "perfect_footprints:R_0201_0603Metric"
-			(at 133.35 206.502 90)
+			(at 120.65 206.502 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9453,7 +9441,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ1GN0R00C"
-			(at 133.35 208.28 0)
+			(at 120.65 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9464,7 +9452,7 @@
 			)
 		)
 		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
-			(at 133.35 208.28 0)
+			(at 120.65 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9475,7 +9463,7 @@
 			)
 		)
 		(property "MPN" "ERJ-1GN0R00C"
-			(at 133.35 208.28 0)
+			(at 120.65 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9486,7 +9474,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic Electronic Components"
-			(at 133.35 208.28 0)
+			(at 120.65 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9497,7 +9485,7 @@
 			)
 		)
 		(property "Size" "0201"
-			(at 140.208 208.026 90)
+			(at 127.508 208.026 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9508,7 +9496,7 @@
 			)
 		)
 		(property "Digi-Key Part Number" "P15979CT-ND"
-			(at 133.35 208.28 90)
+			(at 120.65 208.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9527,7 +9515,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "R5")
+					(reference "R204")
 					(unit 1)
 				)
 			)
@@ -9541,7 +9529,8 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 115.57 215.9 0)
+		(at 133.35 215.9 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9550,8 +9539,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94169b8c-35f0-4156-8e20-cd95661f0a5e")
-		(property "Reference" "C2"
-			(at 118.11 213.36 0)
+		(property "Reference" "C206"
+			(at 130.81 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9562,7 +9551,7 @@
 			)
 		)
 		(property "Value" "1 µF"
-			(at 118.11 215.138 0)
+			(at 130.81 215.138 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9573,7 +9562,7 @@
 			)
 		)
 		(property "Footprint" "perfect_footprints:C_0201_0603Metric"
-			(at 116.5352 219.71 0)
+			(at 132.3848 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9584,7 +9573,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM033R61C105ME15-01A.pdf"
-			(at 115.57 215.9 0)
+			(at 133.35 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9595,7 +9584,7 @@
 			)
 		)
 		(property "Description" "1 µF ±20% 16V Ceramic Capacitor X5R 0201 (0603 Metric)"
-			(at 115.57 215.9 0)
+			(at 133.35 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9606,7 +9595,7 @@
 			)
 		)
 		(property "MPN" "GRM033R61C105ME15D"
-			(at 115.57 215.9 0)
+			(at 133.35 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9617,7 +9606,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 115.57 215.9 0)
+			(at 133.35 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9628,7 +9617,7 @@
 			)
 		)
 		(property "Voltage rating" "16 V"
-			(at 118.364 217.17 0)
+			(at 130.556 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9639,7 +9628,7 @@
 			)
 		)
 		(property "Tolerance" "20 %"
-			(at 118.364 218.186 0)
+			(at 130.556 218.186 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9650,7 +9639,7 @@
 			)
 		)
 		(property "Temperature coefficient" "X5R"
-			(at 118.364 219.202 0)
+			(at 130.556 219.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9661,7 +9650,7 @@
 			)
 		)
 		(property "Size" "0201"
-			(at 118.364 220.218 0)
+			(at 130.556 220.218 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9672,7 +9661,7 @@
 			)
 		)
 		(property "Digi-Key Part Number" "490-18654-1-ND"
-			(at 115.57 215.9 0)
+			(at 133.35 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9691,7 +9680,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C2")
+					(reference "C206")
 					(unit 1)
 				)
 			)
@@ -9715,7 +9704,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c5986f5-dc7a-4924-ab77-2adf3e5c8c79")
-		(property "Reference" "J2"
+		(property "Reference" "J202"
 			(at 194.31 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9809,7 +9798,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "J2")
+					(reference "J202")
 					(unit 1)
 				)
 			)
@@ -9832,7 +9821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9df768f7-5ab1-4072-a13d-7e0b31413908")
-		(property "Reference" "C6"
+		(property "Reference" "C205"
 			(at 135.89 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9973,7 +9962,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C6")
+					(reference "C205")
 					(unit 1)
 				)
 			)
@@ -9997,7 +9986,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ee08e10-e55d-4e46-86ee-c4b93d197376")
-		(property "Reference" "C10"
+		(property "Reference" "C210"
 			(at 143.51 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10138,7 +10127,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C10")
+					(reference "C210")
 					(unit 1)
 				)
 			)
@@ -10161,7 +10150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a876b2f0-a674-4791-b163-914e74fffa14")
-		(property "Reference" "C13"
+		(property "Reference" "C213"
 			(at 231.14 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10302,7 +10291,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C13")
+					(reference "C213")
 					(unit 1)
 				)
 			)
@@ -10325,7 +10314,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8799e73-fa33-44e9-836d-3820e13db3bf")
-		(property "Reference" "C24"
+		(property "Reference" "C224"
 			(at 294.64 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10466,7 +10455,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C24")
+					(reference "C224")
 					(unit 1)
 				)
 			)
@@ -10489,7 +10478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9814870-398f-4b40-a6ba-ad128a2604cc")
-		(property "Reference" "C15"
+		(property "Reference" "C215"
 			(at 243.84 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10630,7 +10619,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C15")
+					(reference "C215")
 					(unit 1)
 				)
 			)
@@ -10643,30 +10632,29 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 96.52 215.9 0)
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 76.2 218.44 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "bb4db5ca-239d-41e8-9f69-bac989158203")
-		(property "Reference" "J1"
-			(at 96.52 211.582 0)
+		(uuid "ba1fbe15-538d-4dca-be7e-47cf2107bd26")
+		(property "Reference" "J201"
+			(at 76.2 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "Value" "Conn_01x04"
-			(at 96.52 222.758 0)
+		(property "Value" "Conn_01x06"
+			(at 76.2 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10674,11 +10662,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify top)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 96.52 215.9 0)
+		(property "Footprint" ""
+			(at 76.2 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10689,7 +10676,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 215.9 0)
+			(at 76.2 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10699,8 +10686,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 96.52 215.9 0)
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 76.2 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10711,27 +10698,27 @@
 			)
 		)
 		(pin "3"
-			(uuid "00c8d8ee-29ba-4b06-a0a2-d9257c59fb96")
+			(uuid "e1226c91-ca33-4d8f-80e2-0cec090df436")
 		)
 		(pin "1"
-			(uuid "11ca45c7-3264-484c-ac00-c679624dfbc5")
+			(uuid "74148d9d-6287-428f-8e2b-0188eb514ed8")
 		)
 		(pin "2"
-			(uuid "645c9ff9-9467-435d-88f2-984a3f8e998d")
+			(uuid "907419c7-15f7-4cca-88be-3b12f1f2664d")
 		)
 		(pin "4"
-			(uuid "7aa7c780-bdc8-45ff-b66f-441a48841480")
+			(uuid "f93a9128-10cf-49c6-ba2a-8bbc1adae889")
+		)
+		(pin "6"
+			(uuid "83d14cbf-5d16-420b-bfed-396c238ccd47")
+		)
+		(pin "5"
+			(uuid "a6b52fcd-e250-4bc0-a179-7c64a9c3efb8")
 		)
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-			(project "linux-sbc"
-				(path "/fa11a02f-8043-4153-ab69-88d766503017/b1491768-4eca-4c4e-8d13-68e94666bd26"
-					(reference "J401")
+					(reference "J201")
 					(unit 1)
 				)
 			)
@@ -10748,7 +10735,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c334e5c2-6be1-47e3-ab27-8d516165cd38")
-		(property "Reference" "C25"
+		(property "Reference" "C225"
 			(at 307.34 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10889,7 +10876,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C25")
+					(reference "C225")
 					(unit 1)
 				)
 			)
@@ -10912,7 +10899,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c63ed005-4b79-4d5f-a0f1-5564edfbfdf1")
-		(property "Reference" "L1"
+		(property "Reference" "L201"
 			(at 213.36 113.284 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11031,7 +11018,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "L1")
+					(reference "L201")
 					(unit 1)
 				)
 			)
@@ -11055,7 +11042,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c992262b-6a86-4fe3-880a-09bc1d0f9d2f")
-		(property "Reference" "#PWR0406"
+		(property "Reference" "#PWR0205"
 			(at 317.5 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11116,7 +11103,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#PWR0406")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -11139,7 +11126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ccfb6f52-4332-4dbd-a189-dcdc0750af6b")
-		(property "Reference" "C5"
+		(property "Reference" "C204"
 			(at 135.89 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11280,7 +11267,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C5")
+					(reference "C204")
 					(unit 1)
 				)
 			)
@@ -11294,7 +11281,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 147.32 210.82 0)
+		(at 147.32 205.74 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -11304,19 +11291,19 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd4fff72-f25e-4357-896d-623913063cf0")
-		(property "Reference" "TP1"
-			(at 147.32 215.138 0)
+		(property "Reference" "TP201"
+			(at 143.002 205.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
+				(justify left)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 149.86 214.122 90)
+			(at 144.018 208.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11327,7 +11314,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 152.4 210.82 0)
+			(at 147.32 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11338,7 +11325,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 210.82 0)
+			(at 147.32 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11349,7 +11336,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 147.32 210.82 0)
+			(at 147.32 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11365,7 +11352,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "TP1")
+					(reference "TP201")
 					(unit 1)
 				)
 			)
@@ -11379,7 +11366,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 128.27 182.88 0)
+		(at 121.92 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11388,8 +11375,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0184265-45fa-41be-9465-028476c200ef")
-		(property "Reference" "R4"
-			(at 129.54 179.832 0)
+		(property "Reference" "R205"
+			(at 123.19 179.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11400,7 +11387,7 @@
 			)
 		)
 		(property "Value" "4.7 kΩ"
-			(at 129.54 181.61 0)
+			(at 123.19 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11411,7 +11398,7 @@
 			)
 		)
 		(property "Footprint" "perfect_footprints:R_0201_0603Metric"
-			(at 126.492 182.88 90)
+			(at 120.142 182.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11422,7 +11409,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
-			(at 128.27 182.88 0)
+			(at 121.92 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11433,7 +11420,7 @@
 			)
 		)
 		(property "Description" "4.7 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
-			(at 128.27 182.88 0)
+			(at 121.92 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11444,7 +11431,7 @@
 			)
 		)
 		(property "MPN" "ERJ-1GNF4701C"
-			(at 128.27 182.88 0)
+			(at 121.92 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11455,7 +11442,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic Electronic Components"
-			(at 128.27 182.88 0)
+			(at 121.92 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11466,7 +11453,7 @@
 			)
 		)
 		(property "Tolerance" "1 %"
-			(at 129.54 182.88 0)
+			(at 123.19 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11477,7 +11464,7 @@
 			)
 		)
 		(property "Power rating" "0.05 W"
-			(at 129.54 184.15 0)
+			(at 123.19 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11488,7 +11475,7 @@
 			)
 		)
 		(property "Size" "0201"
-			(at 129.54 185.4201 0)
+			(at 123.19 185.4201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11499,7 +11486,7 @@
 			)
 		)
 		(property "Digi-Key Part Number" "P123031CT-ND"
-			(at 128.27 182.88 0)
+			(at 121.92 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11518,7 +11505,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "R4")
+					(reference "R205")
 					(unit 1)
 				)
 			)
@@ -11542,7 +11529,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1d5a435-a076-4aa6-bf5c-a881024662cf")
-		(property "Reference" "#PWR0403"
+		(property "Reference" "#PWR0202"
 			(at 146.05 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -11603,7 +11590,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#PWR0403")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -11627,7 +11614,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7268f37-ef48-4cb8-926b-9d82658e0d62")
-		(property "Reference" "#PWR0404"
+		(property "Reference" "#PWR0203"
 			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11688,7 +11675,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#PWR0404")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -11703,7 +11690,7 @@
 	(symbol
 		(lib_name "R_1")
 		(lib_id "Device:R")
-		(at 114.3 182.88 0)
+		(at 107.95 182.88 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -11713,8 +11700,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7b3a4a2-d9d5-41f2-b6b5-1e312fa4cb6b")
-		(property "Reference" "R2"
-			(at 113.03 179.832 0)
+		(property "Reference" "R202"
+			(at 106.68 179.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11725,7 +11712,7 @@
 			)
 		)
 		(property "Value" "10 kΩ"
-			(at 113.03 181.61 0)
+			(at 106.68 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11736,7 +11723,7 @@
 			)
 		)
 		(property "Footprint" "perfect_footprints:R_0201_0603Metric"
-			(at 116.078 182.88 90)
+			(at 109.728 182.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11747,7 +11734,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
-			(at 114.3 182.88 0)
+			(at 107.95 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11758,7 +11745,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
-			(at 114.3 182.88 0)
+			(at 107.95 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11769,7 +11756,7 @@
 			)
 		)
 		(property "MPN" "ERJ-1GNF1002C"
-			(at 114.3 182.88 0)
+			(at 107.95 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11780,7 +11767,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic Electronic Components"
-			(at 114.3 182.88 0)
+			(at 107.95 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11791,7 +11778,7 @@
 			)
 		)
 		(property "Tolerance" "1 %"
-			(at 113.03 182.88 0)
+			(at 106.68 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11802,7 +11789,7 @@
 			)
 		)
 		(property "Power rating" "0.05 W"
-			(at 113.03 184.15 0)
+			(at 106.68 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11813,7 +11800,7 @@
 			)
 		)
 		(property "Size" "0201"
-			(at 113.03 185.4201 0)
+			(at 106.68 185.4201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11824,7 +11811,7 @@
 			)
 		)
 		(property "Digi-Key Part Number" "P122414CT-ND"
-			(at 114.3 182.88 0)
+			(at 107.95 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11843,7 +11830,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "R2")
+					(reference "R202")
 					(unit 1)
 				)
 			)
@@ -11866,7 +11853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb16f169-d7c1-4443-9f51-0de85c6ee257")
-		(property "Reference" "#FLG0402"
+		(property "Reference" "#FLG0202"
 			(at 323.85 118.745 0)
 			(hide yes)
 			(show_name no)
@@ -11927,7 +11914,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#FLG0402")
+					(reference "#FLG0202")
 					(unit 1)
 				)
 			)
@@ -11941,7 +11928,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 104.14 223.52 0)
+		(at 83.82 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11951,8 +11938,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0403d7e-891f-4989-9e36-1c9cbe6445ae")
-		(property "Reference" "#PWR0401"
-			(at 104.14 229.87 0)
+		(property "Reference" "#PWR0201"
+			(at 83.82 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11963,7 +11950,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 104.14 228.6 0)
+			(at 83.82 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11974,7 +11961,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 223.52 0)
+			(at 83.82 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11985,7 +11972,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 223.52 0)
+			(at 83.82 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11996,7 +11983,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 104.14 223.52 0)
+			(at 83.82 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12012,7 +11999,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#PWR0401")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -12035,7 +12022,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1a68b49-e605-46bf-a318-413716619e15")
-		(property "Reference" "C17"
+		(property "Reference" "C217"
 			(at 256.54 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12176,7 +12163,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C17")
+					(reference "C217")
 					(unit 1)
 				)
 			)
@@ -12199,7 +12186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f48469fd-7c2f-447d-a980-dbf896476df9")
-		(property "Reference" "C11"
+		(property "Reference" "C211"
 			(at 205.74 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12340,7 +12327,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C11")
+					(reference "C211")
 					(unit 1)
 				)
 			)
@@ -12363,7 +12350,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f58d8b3d-7819-4751-89d4-e8055156a228")
-		(property "Reference" "L2"
+		(property "Reference" "L202"
 			(at 213.36 120.904 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12482,7 +12469,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "L2")
+					(reference "L202")
 					(unit 1)
 				)
 			)
@@ -12505,7 +12492,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fae9ccba-cf56-4f23-86bf-e4cc34eadc3f")
-		(property "Reference" "C3"
+		(property "Reference" "C202"
 			(at 123.19 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12646,7 +12633,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "C3")
+					(reference "C202")
 					(unit 1)
 				)
 			)
@@ -12669,7 +12656,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd1a3fa3-4eb2-4be7-a439-844ff9f377aa")
-		(property "Reference" "#FLG0401"
+		(property "Reference" "#FLG0201"
 			(at 323.85 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -12730,7 +12717,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776/dd36da1b-27a5-41f5-b8fe-a9440bd8b838"
-					(reference "#FLG0401")
+					(reference "#FLG0201")
 					(unit 1)
 				)
 			)
