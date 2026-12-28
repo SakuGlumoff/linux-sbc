@@ -284,7 +284,7 @@
       {
         "name": "CHASSIS",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 6,
+        "priority": 9,
         "schematic_color": "rgb(0, 194, 0)",
         "tuning_profile": "",
         "wire_width": 12
@@ -292,35 +292,42 @@
       {
         "name": "DDR_CA",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 5,
+        "priority": 8,
         "schematic_color": "rgb(0, 194, 0)",
         "tuning_profile": ""
       },
       {
         "name": "DDR_CLK",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 5,
         "schematic_color": "rgb(194, 0, 194)",
         "tuning_profile": ""
       },
       {
         "name": "DDR_L",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
+        "priority": 7,
         "schematic_color": "rgb(194, 0, 194)",
         "tuning_profile": ""
       },
       {
         "name": "DDR_U",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 6,
         "schematic_color": "rgb(0, 194, 194)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "ETH",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(0, 194, 0)",
         "tuning_profile": ""
       },
       {
         "name": "GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 7,
+        "priority": 10,
         "schematic_color": "rgb(0, 0, 0)",
         "tuning_profile": "",
         "wire_width": 12
@@ -328,22 +335,36 @@
       {
         "name": "PWR",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 8,
+        "priority": 11,
         "schematic_color": "rgb(194, 0, 0)",
         "tuning_profile": "",
         "wire_width": 12
       },
       {
+        "name": "RGB888",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(0, 0, 194)",
+        "tuning_profile": ""
+      },
+      {
         "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 4,
         "schematic_color": "rgb(0, 0, 194)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "WLAN",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(0, 194, 194)",
         "tuning_profile": ""
       },
       {
         "name": "uSD",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 3,
         "schematic_color": "rgb(221, 133, 0)",
         "tuning_profile": ""
       }
@@ -587,6 +608,141 @@
       "/Debug/D_P": [
         "USB"
       ],
+      "/MPU/ETH.CRS_DV": [
+        "ETH"
+      ],
+      "/MPU/ETH.MDC": [
+        "ETH"
+      ],
+      "/MPU/ETH.MDIO": [
+        "ETH"
+      ],
+      "/MPU/ETH.REF_CLK": [
+        "ETH"
+      ],
+      "/MPU/ETH.RXD0": [
+        "ETH"
+      ],
+      "/MPU/ETH.RXD1": [
+        "ETH"
+      ],
+      "/MPU/ETH.TXD0": [
+        "ETH"
+      ],
+      "/MPU/ETH.TXD1": [
+        "ETH"
+      ],
+      "/MPU/ETH.TXEN": [
+        "ETH"
+      ],
+      "/MPU/SCREEN.B0": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.B1": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.B2": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.B3": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.B4": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.B5": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.B6": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.B7": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.DCLK": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.DE": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.G0": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.G1": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.G2": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.G3": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.G4": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.G5": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.G6": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.G7": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.HSYNC": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.R0": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.R1": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.R2": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.R3": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.R4": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.R5": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.R6": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.R7": [
+        "RGB888"
+      ],
+      "/MPU/SCREEN.VSYNC": [
+        "RGB888"
+      ],
+      "/MPU/USB.DN": [
+        "USB"
+      ],
+      "/MPU/USB.DP": [
+        "USB"
+      ],
+      "/MPU/WLAN.CLK": [
+        "WLAN"
+      ],
+      "/MPU/WLAN.CMD": [
+        "WLAN"
+      ],
+      "/MPU/WLAN.D0": [
+        "WLAN"
+      ],
+      "/MPU/WLAN.D1": [
+        "WLAN"
+      ],
+      "/MPU/WLAN.D2": [
+        "WLAN"
+      ],
+      "/MPU/WLAN.D3": [
+        "WLAN"
+      ],
       "/MPU/uSD.CLK": [
         "uSD"
       ],
@@ -603,12 +759,6 @@
         "uSD"
       ],
       "/MPU/uSD.D3": [
-        "uSD"
-      ],
-      "/MPU/uSD.DET_N": [
-        "uSD"
-      ],
-      "/MPU/{uSD}": [
         "uSD"
       ]
     },
@@ -650,7 +800,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 1,
-      "sort_order": 0
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -880,7 +1030,7 @@
         "uuid": "64a25aa9-72d8-4f76-af4b-b929f06a0776"
       }
     ],
-    "used_designators": "#FLG1-5,#FLG101-103,#FLG201-204,#FLG301-304,#FLG601,#PWR1-45,#PWR101-109,#PWR201-206,#PWR301-308,#PWR401-414,#PWR501-507,#PWR601-610,#PWR701-702,#PWR713,#PWR801-805,#PWR901-906,#PWR1106-1107,#SYM101,C1-156,C201-226,C301-326,C401-447,C501-547,C601-608,C701,C801-822,D1-12,D101,D201-202,D301-302,D401-402,D601-608,D701,F1,F101,F201-202,FID1-3,FID101-103,H1-4,H101-104,J1-7,J101-103,J201-202,J301-302,J601-603,J701,J901-902,JP601,L1-4,L201-204,L301-304,R1-144,R201-207,R215-216,R301-385,R401-483,R601-622,R701-703,R801-829,SW1,SW301,SW401,SYM1-3,SYM101-103,TP1-6,TP201,TP301-305,TP401-405,U1-6,U201,U301,U401,U601-603,U801,Y1-2,Y301-302,Y401-402",
+    "used_designators": "#FLG1-5,#FLG101-103,#FLG201-204,#FLG301-304,#FLG501,#FLG601,#PWR1-45,#PWR101-109,#PWR201-206,#PWR301-310,#PWR401-414,#PWR501-510,#PWR601-610,#PWR701-702,#PWR713,#PWR801-806,#PWR901-906,#PWR1106-1107,#SYM101,C1-156,C201-226,C301-326,C401-447,C501-547,C601-622,C701,C801-822,D1-12,D101,D201-202,D301-302,D401-402,D501-508,D601-608,D701,F1,F101,F201-202,FID1-3,FID101-103,H1-4,H101-104,J1-7,J101-103,J201-202,J301-302,J501-503,J601-603,J701,J801-802,J901-902,JP601,L1-4,L201-204,L301-304,R1-144,R201-207,R215-216,R301-386,R401-483,R501-521,R601-629,R701-703,R801-829,SW1,SW301-302,SW401,SYM1-3,SYM101-103,TP1-6,TP201,TP301-305,TP401-405,U1-6,U201,U301,U401,U501-503,U601-603,U801,Y1-2,Y301-302,Y401-402",
     "variants": []
   },
   "sheets": [
@@ -905,12 +1055,12 @@
       "Debug"
     ],
     [
-      "ec4ded28-d7e4-451e-bf24-77dc92e88887",
-      "SD card"
-    ],
-    [
       "8f9e5127-61ab-447c-a648-eb4c91e1a5dd",
       "DDR"
+    ],
+    [
+      "ec4ded28-d7e4-451e-bf24-77dc92e88887",
+      "SD card"
     ],
     [
       "457cd1b5-6d7a-4d2c-af7e-d35ab35ccb93",
