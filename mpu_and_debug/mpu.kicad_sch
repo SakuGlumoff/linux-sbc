@@ -1101,146 +1101,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "R_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_1_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "STMicroelectronics:STM32MP135FAE7"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -19679,7 +19539,6 @@
 		(uuid "ffea9ecb-47e8-4dc7-891e-3b98479fd597")
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 234.95 90)
 		(mirror x)
@@ -19735,7 +19594,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -19867,7 +19726,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -19998,7 +19857,7 @@
 				)
 			)
 		)
-		(property "Description" "32.768 kHz ±20ppm Crystal 9pF 90 kOhms 2-SMD, No Lead"
+		(property "Description" "Two pin crystal"
 			(at 238.76 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -20064,7 +19923,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 237.49 90)
 		(mirror x)
@@ -20120,7 +19978,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -20197,7 +20055,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 63.5 90)
 		(mirror x)
@@ -20253,7 +20110,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -20420,7 +20277,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -20469,7 +20326,7 @@
 				)
 			)
 		)
-		(property "Description" "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+		(property "Description" "Resistor"
 			(at 323.85 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -20623,7 +20480,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -20755,7 +20612,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -21012,7 +20869,7 @@
 				)
 			)
 		)
-		(property "Description" "1 µF ±20% 16V Ceramic Capacitor X5R 0201 (0603 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 96.52 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -21177,7 +21034,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 127 0)
 			(hide yes)
 			(show_name no)
@@ -21260,7 +21117,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -21309,7 +21166,7 @@
 				)
 			)
 		)
-		(property "Description" "Red 625nm LED Indication - Discrete 2V 0603 (1608 Metric)"
+		(property "Description" "Light emitting diode"
 			(at 311.15 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -21364,6 +21221,17 @@
 				(justify left)
 			)
 		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 311.15 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9451af7d-bccf-4d49-ab3d-120f1d30e4a4")
 		)
@@ -21386,7 +21254,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 91.44 90)
 		(mirror x)
@@ -21442,7 +21309,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -21658,7 +21525,7 @@
 				)
 			)
 		)
-		(property "Description" "3 kOhms ±0.5% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thin Film"
+		(property "Description" "Resistor"
 			(at 101.6 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -21812,7 +21679,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -21944,7 +21811,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -22021,7 +21888,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 298.45 224.79 90)
 		(mirror x)
@@ -22077,7 +21943,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 298.45 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -22154,7 +22020,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 298.45 240.03 90)
 		(mirror x)
@@ -22210,7 +22075,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 298.45 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -22319,7 +22184,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "linux-sbc:SW_CK_JS202011CQN_DPDT_Straight"
+		(property "Footprint" "linux-mbc:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 232.41 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -22341,7 +22206,7 @@
 				)
 			)
 		)
-		(property "Description" "Slide Switch DPDT Through Hole"
+		(property "Description" "Switch, dual pole double throw, separate symbols"
 			(at 232.41 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -22419,7 +22284,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 242.57 90)
 		(mirror x)
@@ -22475,7 +22339,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -22607,7 +22471,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 237.49 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -22700,7 +22564,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 231.14 90)
 		(mirror x)
@@ -22756,7 +22619,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -22887,7 +22750,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 240.03 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -22980,7 +22843,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 298.45 242.57 90)
 		(mirror x)
@@ -23036,7 +22898,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 298.45 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -23113,7 +22975,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 215.9 90)
 		(mirror x)
@@ -23169,7 +23030,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -23300,7 +23161,7 @@
 				)
 			)
 		)
-		(property "Description" "27 Ohms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -23399,7 +23260,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 298.45 234.95 90)
 		(mirror x)
@@ -23455,7 +23315,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 298.45 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -23587,7 +23447,7 @@
 				)
 			)
 		)
-		(property "Description" "8 pF ±0.25pF 25V Ceramic Capacitor C0G, NP0 0201 (0603 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 232.41 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -23697,7 +23557,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 93.98 90)
 		(mirror x)
@@ -23753,7 +23612,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -23885,7 +23744,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -24017,7 +23876,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -24149,7 +24008,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -24366,7 +24225,7 @@
 				)
 			)
 		)
-		(property "Description" "1 µF ±20% 16V Ceramic Capacitor X5R 0201 (0603 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 106.68 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -24476,7 +24335,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 298.45 222.25 90)
 		(mirror x)
@@ -24532,7 +24390,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 298.45 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -24693,7 +24551,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 73.66 90)
 		(mirror x)
@@ -24749,7 +24606,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -24859,7 +24716,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "linux-sbc:SW_CK_JS202011CQN_DPDT_Straight"
+		(property "Footprint" "linux-mbc:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 264.16 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -24881,7 +24738,7 @@
 				)
 			)
 		)
-		(property "Description" "Slide Switch DPDT Through Hole"
+		(property "Description" "Switch, dual pole double throw, separate symbols"
 			(at 264.16 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -24959,7 +24816,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 101.6 90)
 		(mirror x)
@@ -25015,7 +24871,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -25146,7 +25002,7 @@
 				)
 			)
 		)
-		(property "Description" "8 pF ±0.25pF 25V Ceramic Capacitor C0G, NP0 0201 (0603 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 284.48 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -27273,7 +27129,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -27405,7 +27261,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -27537,7 +27393,7 @@
 				)
 			)
 		)
-		(property "Description" "8 pF ±0.25pF 25V Ceramic Capacitor C0G, NP0 0201 (0603 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 271.78 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -27647,7 +27503,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 251.46 95.25 0)
 		(mirror y)
@@ -27703,7 +27558,7 @@
 				)
 			)
 		)
-		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 251.46 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -27802,7 +27657,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 218.44 90)
 		(mirror x)
@@ -27858,7 +27712,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -27990,7 +27844,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -28122,7 +27976,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -28199,7 +28053,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 203.2 245.11 90)
 		(mirror x)
@@ -28255,7 +28108,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 203.2 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -28386,7 +28239,7 @@
 				)
 			)
 		)
-		(property "Description" "27 Ohms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -28485,7 +28338,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 217.17 229.87 0)
 		(unit 1)
@@ -28540,7 +28392,7 @@
 				)
 			)
 		)
-		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 217.17 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -28639,7 +28491,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 76.2 90)
 		(mirror x)
@@ -28695,7 +28546,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -28827,7 +28678,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -28959,7 +28810,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -29036,7 +28887,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 245.11 90)
 		(mirror x)
@@ -29092,7 +28942,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -29169,7 +29019,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 83.82 90)
 		(mirror x)
@@ -29225,7 +29074,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -29357,7 +29206,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -29489,7 +29338,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -29621,7 +29470,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -29698,7 +29547,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 214.63 229.87 0)
 		(mirror y)
@@ -29754,7 +29602,7 @@
 				)
 			)
 		)
-		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 214.63 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -29853,7 +29701,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 99.06 90)
 		(mirror x)
@@ -29909,7 +29756,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -29986,7 +29833,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 223.52 90)
 		(mirror x)
@@ -30042,7 +29888,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -30174,7 +30020,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -30306,7 +30152,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -30383,7 +30229,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 219.71 95.25 0)
 		(mirror y)
@@ -30439,7 +30284,7 @@
 				)
 			)
 		)
-		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 219.71 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -30538,7 +30383,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 298.45 247.65 90)
 		(mirror x)
@@ -30594,7 +30438,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 298.45 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -30671,7 +30515,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 205.74 90)
 		(mirror x)
@@ -30727,7 +30570,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -30810,7 +30653,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -30859,7 +30702,7 @@
 				)
 			)
 		)
-		(property "Description" "Red 625nm LED Indication - Discrete 2V 0603 (1608 Metric)"
+		(property "Description" "Light emitting diode"
 			(at 323.85 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -30914,6 +30757,17 @@
 				(justify left)
 			)
 		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 323.85 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "499cddf4-0c5c-46bf-8644-965692487f8d")
 		)
@@ -30936,7 +30790,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 203.2 237.49 90)
 		(mirror x)
@@ -30992,7 +30845,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 203.2 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -31069,7 +30922,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 240.03 90)
 		(mirror x)
@@ -31125,7 +30977,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -31257,7 +31109,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -31389,7 +31241,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -31521,7 +31373,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -31598,7 +31450,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 109.22 90)
 		(mirror x)
@@ -31654,7 +31505,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -31731,7 +31582,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 203.2 242.57 90)
 		(mirror x)
@@ -31787,7 +31637,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 203.2 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -31919,7 +31769,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -32051,7 +31901,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -32133,7 +31983,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -32182,7 +32032,7 @@
 				)
 			)
 		)
-		(property "Description" "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+		(property "Description" "Resistor"
 			(at 311.15 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -32421,7 +32271,7 @@
 				)
 			)
 		)
-		(property "Description" "240 Ohms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 91.44 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -32520,7 +32370,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 71.12 90)
 		(mirror x)
@@ -32576,7 +32425,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -32708,7 +32557,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -32870,7 +32719,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 104.14 90)
 		(mirror x)
@@ -32926,7 +32774,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -33058,7 +32906,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -33190,7 +33038,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -33322,7 +33170,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -33399,7 +33247,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 106.68 90)
 		(mirror x)
@@ -33455,7 +33302,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -33532,7 +33379,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 298.45 237.49 90)
 		(mirror x)
@@ -33588,7 +33434,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 298.45 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -33720,7 +33566,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -33852,7 +33698,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -34014,7 +33860,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 298.45 227.33 90)
 		(mirror x)
@@ -34070,7 +33915,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 298.45 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -35353,7 +35198,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -35484,7 +35329,7 @@
 				)
 			)
 		)
-		(property "Description" "8 pF ±0.25pF 25V Ceramic Capacitor C0G, NP0 0201 (0603 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 245.11 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -35594,7 +35439,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 81.28 90)
 		(mirror x)
@@ -35650,7 +35494,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -35727,7 +35571,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 210.82 90)
 		(mirror x)
@@ -35783,7 +35626,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -36085,7 +35928,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -36162,7 +36005,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 247.65 90)
 		(mirror x)
@@ -36218,7 +36060,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -36380,7 +36222,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 203.2 95.25 0)
 		(unit 1)
@@ -36435,7 +36276,7 @@
 				)
 			)
 		)
-		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 203.2 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -36534,7 +36375,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 96.52 90)
 		(mirror x)
@@ -36590,7 +36430,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -36752,7 +36592,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 226.06 90)
 		(mirror x)
@@ -36808,7 +36647,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -37866,7 +37705,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 364.49 66.04 90)
 		(mirror x)
@@ -37922,7 +37760,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0201 (0603 Metric) Thick Film"
+		(property "Description" "Resistor"
 			(at 364.49 66.04 0)
 			(hide yes)
 			(show_name no)

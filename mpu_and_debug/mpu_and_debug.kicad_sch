@@ -1603,7 +1603,7 @@
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
@@ -1717,7 +1717,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "linux-sbc:WEEE_logo"
+		(symbol "linux-mbc:WEEE_logo"
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
@@ -1802,7 +1802,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "linux-sbc:layer_marking_8_layers"
+		(symbol "linux-mbc:layer_marking_8_layers"
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
@@ -2397,6 +2397,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 12.7 177.8)
@@ -2835,6 +2950,12 @@
 		(uuid "12e291b3-5100-47a6-942d-52aebe4a39ec")
 	)
 	(junction
+		(at 302.26 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "267b585b-924b-47e4-9c85-edc849ea3439")
+	)
+	(junction
 		(at 219.71 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2913,6 +3034,12 @@
 		(uuid "9971a820-eb53-4778-b5b1-86092016cd7c")
 	)
 	(junction
+		(at 365.76 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e6b53ba-f073-427d-aa4a-f923cae03bd4")
+	)
+	(junction
 		(at 237.49 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2967,6 +3094,12 @@
 		(uuid "dba69d46-2fdc-4faf-ae9f-7c49980debf9")
 	)
 	(junction
+		(at 234.95 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dea389ed-8a5c-4b18-8119-812850bd6222")
+	)
+	(junction
 		(at 350.52 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2977,6 +3110,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e5fe913a-16bb-44d7-ba1c-4940279f3920")
+	)
+	(junction
+		(at 222.25 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3a6ba64-e116-43de-b95e-8ed466c4d6b9")
 	)
 	(junction
 		(at 350.52 78.74)
@@ -3122,16 +3261,6 @@
 		)
 		(uuid "0ec14a9b-6d31-4f78-a747-7e8329c395e0")
 	)
-	(wire
-		(pts
-			(xy 222.25 138.43) (xy 222.25 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10c3ecf3-563b-46be-84c9-d0acd80e2a26")
-	)
 	(bus
 		(pts
 			(xy 358.14 111.76) (xy 368.3 111.76)
@@ -3204,6 +3333,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 137.16) (xy 236.22 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22cc54b1-1d74-4d2c-9dcd-2ff900aff728")
+	)
+	(wire
+		(pts
 			(xy 335.28 93.98) (xy 335.28 113.03)
 		)
 		(stroke
@@ -3231,16 +3370,6 @@
 			(type default)
 		)
 		(uuid "2794b5cb-d9fc-44d3-9fb0-c6919a590d4a")
-	)
-	(wire
-		(pts
-			(xy 234.95 138.43) (xy 234.95 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28ce9c73-058b-40f4-aae5-238c9b0c8899")
 	)
 	(bus
 		(pts
@@ -3294,6 +3423,26 @@
 	)
 	(wire
 		(pts
+			(xy 302.26 71.12) (xy 302.26 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36d3a09d-e0bb-4d28-ac2f-f5987027f91a")
+	)
+	(wire
+		(pts
+			(xy 220.98 137.16) (xy 222.25 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36e87465-2d0d-410a-8f20-e6f1167f544f")
+	)
+	(wire
+		(pts
 			(xy 354.33 160.02) (xy 368.3 160.02)
 		)
 		(stroke
@@ -3314,13 +3463,23 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 93.98) (xy 302.26 110.49)
+			(xy 302.26 99.06) (xy 302.26 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3998618f-f8cf-47f1-905b-b6a2606c6bf2")
+	)
+	(wire
+		(pts
+			(xy 365.76 72.39) (xy 368.3 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41541f34-713b-4ce5-a3e9-29534a5f08e8")
 	)
 	(wire
 		(pts
@@ -3534,7 +3693,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 91.44) (xy 299.72 91.44)
+			(xy 304.8 96.52) (xy 299.72 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3624,6 +3783,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 72.39) (xy 365.76 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ae6fb2a-2727-4fcb-b442-5a8e15cc72cb")
+	)
+	(wire
+		(pts
 			(xy 228.6 104.14) (xy 228.6 105.41)
 		)
 		(stroke
@@ -3694,7 +3863,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 135.89) (xy 234.95 127)
+			(xy 234.95 127) (xy 234.95 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3764,7 +3933,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 72.39) (xy 368.3 72.39)
+			(xy 302.26 72.39) (xy 365.76 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3834,6 +4003,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 157.48) (xy 368.3 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0db055d-d754-49d7-a89d-5cad7b15935b")
+	)
+	(wire
+		(pts
 			(xy 342.9 86.36) (xy 342.9 120.65)
 		)
 		(stroke
@@ -3894,16 +4073,6 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 157.48) (xy 368.3 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be896c18-2276-4f3b-93fa-f6980bbc0af7")
-	)
-	(wire
-		(pts
 			(xy 342.9 120.65) (xy 330.2 120.65)
 		)
 		(stroke
@@ -3914,7 +4083,7 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 91.44) (xy 299.72 113.03)
+			(xy 299.72 96.52) (xy 299.72 113.03)
 		)
 		(stroke
 			(width 0)
@@ -4014,7 +4183,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 93.98) (xy 302.26 93.98)
+			(xy 304.8 99.06) (xy 302.26 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4064,7 +4233,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 99.06) (xy 247.65 99.06)
+			(xy 234.95 99.06) (xy 297.18 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4124,7 +4293,17 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 135.89) (xy 222.25 127)
+			(xy 297.18 93.98) (xy 304.8 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efef49cd-1818-4aaf-bf61-f5fffd477d98")
+	)
+	(wire
+		(pts
+			(xy 222.25 127) (xy 222.25 138.43)
 		)
 		(stroke
 			(width 0)
@@ -4181,6 +4360,16 @@
 			(type default)
 		)
 		(uuid "f814f0bc-90d7-412a-b381-6fdb2705cbab")
+	)
+	(wire
+		(pts
+			(xy 297.18 99.06) (xy 297.18 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb5eb0c2-d53d-4b46-bbf0-7550ddbbac8c")
 	)
 	(bus
 		(pts
@@ -5672,16 +5861,6 @@
 		)
 		(uuid "c493ebec-3653-499c-addb-781f25a9a806")
 	)
-	(label "V_5V0"
-		(at 354.33 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f350a929-4fcb-48d1-b2e5-814c75c4a808")
-	)
 	(symbol
 		(lib_id "Device:R")
 		(at 228.6 135.89 90)
@@ -5737,7 +5916,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 1206 (3216 Metric) Automotive AEC-Q200 Thick Film"
+		(property "Description" "Resistor"
 			(at 228.6 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -5808,6 +5987,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 220.98 137.16 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a3fc746-d21f-4e9c-8843-42bdcbc773bb")
+		(property "Reference" "#FLG0101"
+			(at 219.075 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 217.932 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 220.98 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82d1351e-2028-4a0b-9a1c-0c4693113de0")
+		)
+		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776"
+					(reference "#FLG0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_TVS")
 		(at 260.35 85.09 90)
 		(mirror x)
@@ -5863,7 +6120,7 @@
 				)
 			)
 		)
-		(property "Description" "12V Clamp 33.3A Ipp Tvs Diode Surface Mount DO-214AC"
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 260.35 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -5939,7 +6196,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -5988,7 +6245,7 @@
 				)
 			)
 		)
-		(property "Description" "1000 pF ±10% 1000V (1kV) Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -6177,7 +6434,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -6226,7 +6483,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 35V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 292.1 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6385,7 +6642,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole with connection"
 			(at 45.72 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6866,7 +7123,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole with connection"
 			(at 33.02 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6895,6 +7152,85 @@
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776"
 					(reference "H101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 236.22 137.16 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4065d8aa-56f2-496d-9928-5965ef1bb8f1")
+		(property "Reference" "#FLG0102"
+			(at 238.125 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 239.268 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 236.22 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb4431dd-10f1-4c9e-b2c7-8a21e4d157f7")
+		)
+		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776"
+					(reference "#FLG0102")
 					(unit 1)
 				)
 			)
@@ -6955,7 +7291,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 285.75 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7261,7 +7597,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole with connection"
 			(at 39.37 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -7296,7 +7632,7 @@
 		)
 	)
 	(symbol
-		(lib_id "linux-sbc:layer_marking_8_layers")
+		(lib_id "linux-mbc:layer_marking_8_layers")
 		(at 177.8 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -7306,8 +7642,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d8c4cc1-788f-49e6-8a83-8f14fbaad57d")
-		(property "Reference" "SYM102"
-			(at 177.8 149.86 0)
+		(property "Reference" "SYM101"
+			(at 177.8 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7317,7 +7653,7 @@
 			)
 		)
 		(property "Value" "Layer marker 8 layers"
-			(at 177.8 154.686 0)
+			(at 177.8 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7362,7 +7698,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776"
-					(reference "SYM102")
+					(reference "SYM101")
 					(unit 1)
 				)
 			)
@@ -7501,7 +7837,7 @@
 				)
 			)
 		)
-		(property "Description" "PTC RESET FUSE 12V 2.6A 1812"
+		(property "Description" "Fuse"
 			(at 254 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7577,7 +7913,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -7626,7 +7962,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 35V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 279.4 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7810,15 +8146,15 @@
 		(at 165.1 165.1 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b43fb7cc-af8f-411e-9f33-091dae4d3be6")
-		(property "Reference" "SYM101"
-			(at 165.1 160.02 0)
+		(property "Reference" "#SYM101"
+			(at 165.1 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7828,7 +8164,7 @@
 			)
 		)
 		(property "Value" "ESD warning"
-			(at 165.1 171.45 0)
+			(at 165.1 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7873,7 +8209,85 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776"
-					(reference "SYM101")
+					(reference "#SYM101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 302.26 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf99245a-4960-460d-bd74-29db48aa6a78")
+		(property "Reference" "#FLG0103"
+			(at 302.26 69.215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 302.26 68.072 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 302.26 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 302.26 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 302.26 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7adc24e-1e54-4a3b-886d-9a38f72ed163")
+		)
+		(instances
+			(project "mpu_and_debug"
+				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776"
+					(reference "#FLG0103")
 					(unit 1)
 				)
 			)
@@ -7935,7 +8349,7 @@
 				)
 			)
 		)
-		(property "Description" "20 Position Connector Self Mating, Non-Gendered, Hermaphroditic Surface Mount Gold"
+		(property "Description" "Generic shielded connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 229.87 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8052,7 +8466,7 @@
 		)
 	)
 	(symbol
-		(lib_id "linux-sbc:WEEE_logo")
+		(lib_id "linux-mbc:WEEE_logo")
 		(at 190.5 165.1 0)
 		(unit 1)
 		(body_style 1)
@@ -8062,26 +8476,24 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd69bccc-943f-4d78-8354-9d159195bc0d")
-		(property "Reference" "SYM103"
-			(at 190.5 163.322 0)
+		(property "Reference" "SYM102"
+			(at 190.5 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
 		(property "Value" "WEEE logo"
-			(at 190.5 166.878 0)
+			(at 190.5 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify top)
 			)
 		)
 		(property "Footprint" "Symbol:WEEE-Logo_8.4x12mm_SilkScreen"
@@ -8120,7 +8532,7 @@
 		(instances
 			(project "mpu_and_debug"
 				(path "/64a25aa9-72d8-4f76-af4b-b929f06a0776"
-					(reference "SYM103")
+					(reference "SYM102")
 					(unit 1)
 				)
 			)
@@ -8182,7 +8594,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole with connection"
 			(at 52.07 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9026,7 +9438,7 @@
 			)
 		)
 		(pin "V_DDR" output
-			(at 304.8 93.98 180)
+			(at 304.8 99.06 180)
 			(uuid "c0c243c9-d17b-4aee-8288-910e56393b4f")
 			(effects
 				(font
@@ -9046,7 +9458,7 @@
 			)
 		)
 		(pin "V_REF_DDR" output
-			(at 304.8 91.44 180)
+			(at 304.8 96.52 180)
 			(uuid "26ddd1dc-f0fd-4b0e-bc6c-e7d4e6327b79")
 			(effects
 				(font
@@ -9093,6 +9505,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "FB_V_5V0" input
+			(at 304.8 93.98 180)
+			(uuid "9d627743-146d-4c29-9453-43260cce0431")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
