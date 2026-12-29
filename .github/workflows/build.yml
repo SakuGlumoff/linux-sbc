@@ -1,6 +1,7 @@
 name: Build
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - trunk
@@ -11,6 +12,9 @@ jobs:
     runs-on: [self-hosted, docker]
     container:
       image: kicad/kicad:10.0
+    strategy:
+      matrix:
+        board: [power, mpu_and_debug, peripherals]
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -21,21 +25,12 @@ jobs:
               sudo chmod 644 fonts/courier_new.ttf
               sudo mv fonts/courier_new.ttf /usr/local/share/fonts
               fc-cache
-      - name: Generate PDF
-        run: kicad-cli sch export pdf --output linux-sbc.pdf --default-font "Courier New" linux-sbc.kicad_sch
+      - name: Generate PDF of schematics
+        run: kicad-cli sch export pdf --output ${{ matrix.board }}.pdf --default-font "Courier New" ${{ matrix.board }}/${{ matrix.board }}.kicad_sch
       - name: Archive schematics
         uses: actions/upload-artifact@v7
         with:
-          name: schematics
-          path: linux-sbc.pdf
+          name: ${{ matrix.board }}
+          path: ${{ matrix.board }}.pdf
           if-no-files-found: error
           archive: false
-      - name: Generate manufacturing files
-        run: |
-              kicad-cli jobset run --stop-on-error --file manuf.kicad_jobset linux-sbc.kicad_pcb
-      - name: Archive manufacturing files
-        uses: actions/upload-artifact@v7
-        with:
-          name: manufacturing
-          path: manufacturing/*
-          if-no-files-found: error
