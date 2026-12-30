@@ -305,6 +305,108 @@
       "/Ethernet/{ETH}": [
         "ETH"
       ],
+      "/MPU and Debug board connectors/ETH.CRS_DV": [
+        "ETH"
+      ],
+      "/MPU and Debug board connectors/ETH.MDC": [
+        "ETH"
+      ],
+      "/MPU and Debug board connectors/ETH.MDIO": [
+        "ETH"
+      ],
+      "/MPU and Debug board connectors/ETH.REF_CLK": [
+        "ETH"
+      ],
+      "/MPU and Debug board connectors/ETH.RXD0": [
+        "ETH"
+      ],
+      "/MPU and Debug board connectors/ETH.RXD1": [
+        "ETH"
+      ],
+      "/MPU and Debug board connectors/ETH.TXD0": [
+        "ETH"
+      ],
+      "/MPU and Debug board connectors/ETH.TXD1": [
+        "ETH"
+      ],
+      "/MPU and Debug board connectors/ETH.TXEN": [
+        "ETH"
+      ],
+      "/MPU and Debug board connectors/SCREEN.B0": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.B1": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.B2": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.B3": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.B4": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.B5": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.B6": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.B7": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.G0": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.G1": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.G2": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.G3": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.G4": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.G5": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.G6": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.G7": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/SCREEN.R0": [
+        "RGB888"
+      ],
+      "/MPU and Debug board connectors/USB.DN": [
+        "USB"
+      ],
+      "/MPU and Debug board connectors/USB.DP": [
+        "USB"
+      ],
+      "/MPU and Debug board connectors/WLAN.CLK": [
+        "WLAN"
+      ],
+      "/MPU and Debug board connectors/WLAN.CMD": [
+        "WLAN"
+      ],
+      "/MPU and Debug board connectors/WLAN.D0": [
+        "WLAN"
+      ],
+      "/MPU and Debug board connectors/WLAN.D1": [
+        "WLAN"
+      ],
+      "/MPU and Debug board connectors/WLAN.D2": [
+        "WLAN"
+      ],
+      "/MPU and Debug board connectors/WLAN.D3": [
+        "WLAN"
+      ],
       "/UI/SCREEN": [
         "SCREEN"
       ],
@@ -358,6 +460,9 @@
       ],
       "/WLAN and BT/{WLAN}": [
         "WLAN"
+      ],
+      "GND": [
+        "RGB888"
       ]
     },
     "netclass_patterns": []
@@ -376,8 +481,8 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "method": 0,
-      "sort_order": 0
+      "method": 1,
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -503,7 +608,7 @@
         "uuid": "044657ba-d021-4806-981d-74205e773e87"
       }
     ],
-    "used_designators": "#PWR101,#PWR103-104,#PWR203,#PWR409-410,#PWR413-414,#PWR609-610,#PWR1106,C1-44,C101,C608,D1-12,F1-2,F101-102,FB1,FID101-103,H101-104,J1-8,J603,L1-2,R1-54,R101,R621,SYM101-103,TP1-6,U1-7,U603,X1-2,Y1",
+    "used_designators": "#FLG1-5,#FLG101-103,#FLG201-202,#FLG501,#PWR1-45,#PWR101-109,#PWR201-206,#PWR301-311,#PWR401-407,#PWR409-410,#PWR413-414,#PWR501-504,#PWR506-507,#PWR509,#PWR601-606,#PWR609-610,#PWR701-705,#PWR1106,C1-44,C101-103,C201-208,C301-323,C401-405,C501-504,C608,C701,D1-14,D101,D201,D301-307,D401,D501,D505-506,D509,D701-703,F1-2,F101-102,FB1,FB201,FID1-3,FID101-106,H1-4,H101-108,J1-13,J201,J301-302,J401-403,J501,J503-505,J601-603,J701-704,L1-2,L401,L501,R1-61,R101-102,R201-218,R301-312,R401-409,R501-518,R621,R701-707,SYM1-3,SYM101-106,TP1-6,TP201-202,TP301-304,U1-8,U201,U301-303,U401-402,U501,U603,U701,X1-2,X401-402,Y1,Y301",
     "variants": []
   },
   "sheets": [
@@ -526,6 +631,14 @@
     [
       "0f9e26a3-d913-452f-8644-1afe1ffaa248",
       "WLAN and BT"
+    ],
+    [
+      "14e94bd9-0bb4-4838-a625-eca771687dbe",
+      "MPU and Debug board connectors"
+    ],
+    [
+      "c1b56a64-5e9c-452e-9eb3-4682f64043d8",
+      "Debug"
     ]
   ],
   "text_variables": {},
